@@ -1,17 +1,32 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="project-workspace" data-project="finance" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <title>Kalkulator Penjatahan IPO</title>
   <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body>
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">KP</span><strong>Penjatahan IPO</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a>
+    </nav>
+  </div>
+</header>
+<section class="project-overview" aria-label="Pengantar proyek">
+  <div><p class="project-kicker">Sigit Berkarya</p><h1>Penjatahan IPO</h1><p>Hitung estimasi penjatahan berdasarkan nilai pemesanan dan parameter penawaran.</p></div>
+  <a class="project-workspace-link" href="#workspace">Buka alat</a>
+</section>
+<div id="workspace" class="project-workspace-body">
+
 <div class="container">
   <div class="card">
-    <h1>
+    <h2>
       Kalkulator Penjatahan IPO
       <span class="badge">E-IPO HELPER</span>
-    </h1>
+    </h2>
     <div class="subtitle">
       Masukkan data prospektus, lalu sesuaikan asumsi investor untuk estimasi penjatahan retail & non-retail.
     </div>
@@ -185,5 +200,6 @@
 </div>
 
 <script src="script.js"></script>
+</div>
 </body>
 </html>

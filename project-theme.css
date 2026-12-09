@@ -1,0 +1,215 @@
+/* Shared portfolio project frame. Project-specific visuals and controls stay in their own stylesheets. */
+:root {
+  --project-bg: #f6f8fb;
+  --project-surface: #fff;
+  --project-soft: #edf1f6;
+  --project-text: #182234;
+  --project-muted: #526077;
+  --project-border: #d9e1eb;
+  --project-hue: 214;
+  --project-accent: hsl(var(--project-hue) 68% 37%);
+  --project-action: hsl(var(--project-hue) 69% 36%);
+  --project-tint: hsl(var(--project-hue) 58% 94%);
+  --project-dot: hsl(var(--project-hue) 52% 49% / .21);
+  --project-width: 1120px;
+  color-scheme: light;
+}
+:root[data-theme="dark"], :root.dark {
+  --project-bg: #15171b;
+  --project-surface: #20242b;
+  --project-soft: #262c35;
+  --project-text: #edf1f8;
+  --project-muted: #b6c1d2;
+  --project-border: #404957;
+  --project-accent: hsl(var(--project-hue) 83% 79%);
+  --project-action: hsl(var(--project-hue) 69% 38%);
+  --project-tint: hsl(var(--project-hue) 22% 24%);
+  --project-dot: hsl(var(--project-hue) 72% 73% / .19);
+  color-scheme: dark;
+}
+:root[data-project="water"] { --project-hue: 203; }
+:root[data-project="energy"] { --project-hue: 34; }
+:root[data-project="health"] { --project-hue: 182; }
+:root[data-project="field"] { --project-hue: 160; }
+:root[data-project="lab"] { --project-hue: 254; }
+:root[data-project="vehicle"] { --project-hue: 355; }
+:root[data-project="finance"] { --project-hue: 220; }
+:root[data-project="reading"] { --project-hue: 158; }
+:root[data-project] body {
+  background-color: var(--project-bg);
+  color: var(--project-text);
+}
+.project-page, .project-support, .project-workspace:not(.dark) {
+  --bg: var(--project-bg);
+  --ink: var(--project-text);
+  --text: var(--project-text);
+  --muted: var(--project-muted);
+  --line: var(--project-border);
+  --bd: var(--project-border);
+  --panel: var(--project-surface);
+  --card: var(--project-surface);
+  --soft: var(--project-soft);
+}
+.project-workspace[data-project="finance"],
+.project-workspace[data-project="reading"],
+.project-workspace[data-project="lab"] {
+  --primary: var(--project-action);
+  --accent: var(--project-accent);
+  --accent-soft: var(--project-tint);
+  --border: var(--project-border);
+}
+.project-page[data-project="health"] { --blue: var(--project-accent); --blue-light: var(--project-tint); }
+.project-page[data-project="water"] { --blue-700: var(--project-accent); }
+.project-page[data-project="energy"] { --amber-600: var(--project-accent); }
+.project-page[data-project="field"] { --green-700: var(--project-accent); }
+.project-page[data-project="lab"] { --violet-700: var(--project-accent); }
+.project-page { --page: var(--project-bg); --surface: var(--project-surface); --accent: var(--project-accent); --stage: var(--project-soft); }
+.project-page body::before { content: none; }
+.project-page .hero-device { animation: none; }
+.project-workspace[data-project="finance"] body { display: block; padding: 0; background-image: none; }
+.project-workspace-body { scroll-margin-top: 85px; }
+.project-workspace-body > .container { margin-inline: auto; }
+.project-workspace[data-project="finance"] .project-workspace-body:has(> .container > .card) { padding-inline: 14px; }
+.project-bar {
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 35;
+  border-bottom: 1px solid var(--project-border);
+  background: var(--project-surface);
+  color: var(--project-text);
+  font: 500 14px/1.4 system-ui, sans-serif;
+}
+.project-bar-inner {
+  width: min(var(--project-width), calc(100% - 36px));
+  min-height: 64px;
+  margin: auto;
+  padding-block: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.project-identity { display: inline-flex; align-items: center; gap: 11px; }
+.project-identity strong { font-size: 16px; }
+.project-monogram {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 8px;
+  background: var(--project-tint);
+  color: var(--project-accent);
+  font-weight: 780;
+}
+.project-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; }
+.project-nav a { color: var(--project-accent); text-decoration: none; padding-block: 7px; }
+.project-nav a:hover { text-decoration: underline; }
+.project-theme {
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--project-border);
+  border-radius: 8px;
+  background: var(--project-surface);
+  color: var(--project-text);
+  cursor: pointer;
+  font: inherit;
+}
+.project-bar :focus-visible { outline: 2px solid var(--project-accent); outline-offset: 3px; }
+.project-page { scroll-padding-top: 85px; }
+.project-page :is(.container, .wrap) { max-width: var(--project-width); }
+.project-page .project-overview,
+.project-page header.hero .hero-inner,
+.project-workspace .project-overview {
+  display: grid;
+  grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr);
+  align-items: center;
+  gap: clamp(22px, 4.4vw, 48px);
+  padding-block: clamp(34px, 6vw, 66px);
+  background-image: radial-gradient(circle, var(--project-dot) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.project-page header.hero { display: block; padding: 0; background: none; }
+.project-page .project-overview h1,
+.project-page header.hero h1,
+.project-workspace .project-overview h1 {
+  margin: 0 0 12px;
+  font: 760 clamp(1.8rem,4vw,2.65rem)/1.12 system-ui, sans-serif;
+  letter-spacing: -.028em;
+  color: var(--project-text);
+}
+.project-page .project-overview :is(.eyebrow, .context),
+.project-page header.hero .kicker,
+.project-workspace .project-overview .project-kicker {
+  margin: 0 0 10px;
+  font: 700 .74rem/1.35 system-ui, sans-serif;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+  color: var(--project-accent);
+}
+.project-page .project-overview .lead, .project-page header.hero .desc { color: var(--project-muted); font-size: 1.06rem; }
+.project-page .section-head .kicker { color: var(--project-accent); }
+.project-page .section-head h2, .project-page .section > h2 {
+  font-family: system-ui, sans-serif;
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  letter-spacing: -.025em;
+}
+.project-page .section { border-color: var(--project-border); }
+.project-hero-photo { margin: 0; }
+.project-hero-photo img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.project-hero-photo figcaption { margin-top: 8px; color: var(--project-muted); font-size: .85rem; }
+.project-page .tag, .project-page .focus-tag {
+  color: var(--project-accent);
+  background: var(--project-surface);
+  border-color: var(--project-border);
+}
+.project-page .panel { background: var(--project-surface); border-color: var(--project-border); }
+.project-page[data-project="health"] :is(.mock,.card,.feature-card) { background: var(--project-surface); color: var(--project-text); }
+.project-page[data-project="health"] .section :is(h2,h3) { color: var(--project-text); }
+.project-page .product-photo { background: var(--project-soft); }
+.project-page[data-project="system"] thead { color: var(--project-accent); }
+.project-page .icon-chip { background: var(--project-tint); color: var(--project-accent); }
+.project-page :is(.btn, .control, .btn-outline):not(.primary) {
+  background: var(--project-surface);
+  color: var(--project-text);
+  border-color: var(--project-border);
+  transition: border-color .15s ease;
+}
+.project-page :is(.btn.primary, .control.primary, .btn-primary) {
+  background: var(--project-action);
+  color: #fff;
+  border-color: var(--project-action);
+}
+.project-page .btn.danger { color: #b52525; }
+.project-page[data-theme="dark"] .btn.danger { color: #ffaaaa; }
+.project-page .status-card { background: var(--project-tint); color: var(--project-text); border-color: var(--project-border); }
+.project-page :is(.flow-step, .chart-wrap, .log-list li, .sim-tabs, .mini-card, .mock-field) {
+  background: var(--project-soft);
+  border-color: var(--project-border);
+  color: var(--project-text);
+}
+.project-page .sim-tab { color: var(--project-muted); }
+.project-page .sim-tab.active { color: var(--project-accent); background: var(--project-surface); }
+.project-page[data-project="water"] .demo-tabs { background: var(--project-soft); }
+.project-page[data-project="water"] .demo-tab { color: var(--project-muted); }
+.project-page[data-project="water"] .demo-tab.active { color: var(--project-accent); background: var(--project-surface); }
+.project-page[data-project="water"] .status-badge:not(.filling) { background: var(--project-tint); color: var(--project-accent); }
+.project-page[data-project="health"] :is(.arch-layer,.positioning blockquote) { color: var(--project-text); }
+.project-page .checklist li { background: var(--project-surface); border-color: var(--project-border); }
+.project-page .stepper button { background: var(--project-surface); color: var(--project-accent); }
+.project-workspace .project-overview {
+  width: min(var(--project-width), calc(100% - 36px));
+  margin-inline: auto;
+  color: var(--project-text);
+}
+.project-workspace .project-overview p { margin: 0; color: var(--project-muted); max-width: 54ch; }
+.project-workspace .project-workspace-link { justify-self: end; color: var(--project-accent); background: var(--project-tint); border: 1px solid var(--project-border); border-radius: 8px; padding: 9px 14px; text-decoration: none; font: 650 14px/1.5 system-ui,sans-serif; }
+@media (max-width: 700px) {
+  .project-page .project-overview,
+  .project-page header.hero .hero-inner,
+  .project-workspace .project-overview { grid-template-columns: minmax(0,1fr); }
+  .project-workspace .project-workspace-link { justify-self: start; }
+  .project-nav { gap: 4px 10px; }
+}

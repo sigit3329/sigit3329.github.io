@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="system">
+<html lang="id" class="project-workspace" data-project="lab">
 <head>
   <!-- LOCK: pre-hide -->
 <style>
@@ -29,14 +29,29 @@
   <meta name="theme-color" content="#0ea5e9" />
   <link rel="stylesheet" href="styles.css" />
   <script defer src="app.js"></script>
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body>
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">DA</span><strong>Ducky Script ke Arduino</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a>
+    </nav>
+  </div>
+</header>
+<section class="project-overview" aria-label="Pengantar proyek">
+  <div><p class="project-kicker">Sigit Berkarya</p><h1>Ducky Script ke Arduino</h1><p>Ruang kerja untuk konversi format skrip dan ekspor hasil.</p></div>
+  <a class="project-workspace-link" href="#workspace">Buka alat</a>
+</section>
+<div id="workspace" class="project-workspace-body">
+
   <div class="container">
     <header class="site-header">
       <div class="brand">
         <div class="avatar">DA</div>
         <div>
-          <h1 class="title">Ducky Script → Arduino</h1>
+          <h2 class="title">Ducky Script → Arduino</h2>
           <p class="subtitle">Konversi otomatis ke <b>Keyboard.h</b> • Dark/Light • Salin & Unduh</p>
         </div>
       </div>
@@ -184,5 +199,6 @@ ENTER"></textarea>
 </script>
 
 
+</div>
 </body>
 </html>

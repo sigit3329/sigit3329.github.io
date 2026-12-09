@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id" data-theme="light">
+<html lang="id" class="project-page" data-project="system" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -73,21 +73,20 @@
 }
 </script>
 <link rel="stylesheet" href="../project-details.css">
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body>
-  <header class="site-nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="../">Sigit Berkarya</a>
-      <nav aria-label="Navigasi Smart Locker">
-        <a href="#konfigurasi">Konfigurasi</a>
-        <a href="#varian">Varian &amp; harga</a>
-        <button class="control" type="button" id="themeToggle">Mode gelap</button>
-      </nav>
-    </div>
-  </header>
+  <header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">SL</span><strong>Smart Locker RFID</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="#konfigurasi">Konfigurasi</a><a href="#varian">Varian dan harga</a><a href="/">Portofolio</a><button class="project-theme" id="themeToggle" type="button">Mode gelap</button>
+    </nav>
+  </div>
+</header>
 
   <main class="wrap">
-    <section class="intro" aria-labelledby="judul">
+    <section class="intro project-overview" aria-labelledby="judul">
       <div>
         <p class="context">Sistem penyimpanan elektronik</p>
         <h1 id="judul">Smart Locker RFID</h1>

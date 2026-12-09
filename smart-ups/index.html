@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="project-page" data-project="energy" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -72,22 +72,23 @@
 }
 </script>
 <link rel="stylesheet" href="../project-details.css">
+<link rel="stylesheet" href="/project-theme.css">
+<script src="/theme.js"></script>
 </head>
 <body>
 
-<div class="topbar">
-  <div class="topbar-inner">
-    <a class="brand-mark" href="#top">
-      <span class="logo-dot">SU</span>
-      <span class="name">Smart UPS<small>Energy &amp; Power Monitoring</small></span>
-    </a>
-    <a class="back-link" href="../">&larr; Kembali ke portofolio</a>
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">SU</span><strong>Smart UPS</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a><button class="project-theme" id="themeToggle" type="button">Mode gelap</button>
+    </nav>
   </div>
-</div>
+</header>
 
 <main id="top">
   <div class="container">
-    <section class="hero">
+    <section class="hero project-overview">
       <div class="hero-copy">
         <p class="eyebrow">IoT Energy &amp; Power Monitoring System</p>
         <h1>Smart UPS untuk monitoring daya dan baterai</h1>

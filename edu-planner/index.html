@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<html lang="id" class="project-workspace" data-project="finance">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -7,14 +7,29 @@
   <meta name="theme-color" content="#0ea5e9" />
   <link rel="stylesheet" href="styles.css" />
   <script defer src="app.js"></script>
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body>
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">DP</span><strong>Dana Pendidikan</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a>
+    </nav>
+  </div>
+</header>
+<section class="project-overview" aria-label="Pengantar proyek">
+  <div><p class="project-kicker">Sigit Berkarya</p><h1>Dana Pendidikan</h1><p>Perkirakan kebutuhan dana pendidikan dan target tabungan.</p></div>
+  <a class="project-workspace-link" href="#workspace">Buka alat</a>
+</section>
+<div id="workspace" class="project-workspace-body">
+
   <div class="container">
     <header class="site-header">
       <div class="brand">
         <div class="avatar">EDU</div>
         <div>
-          <h1 class="title">Perencana Dana Pendidikan</h1>
+          <h2 class="title">Perencana Dana Pendidikan</h2>
           <p class="subtitle">Proyeksi biaya TK–S2 + kebutuhan nabung bulanan (Rupiah)</p>
         </div>
       </div>
@@ -86,5 +101,6 @@
 
     <footer class="site-footer"><p>© <span id="year"></span> Perencana Dana Pendidikan</p></footer>
   </div>
+</div>
 </body>
 </html>

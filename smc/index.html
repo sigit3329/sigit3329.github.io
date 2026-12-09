@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="project-workspace" data-project="finance" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +7,26 @@
   <link rel="stylesheet" href="style.css?v=FINAL">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body>
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">SM</span><strong>SMC Trading Simulator</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a>
+    </nav>
+  </div>
+</header>
+<section class="project-overview" aria-label="Pengantar proyek">
+  <div><p class="project-kicker">Sigit Berkarya</p><h1>SMC Trading Simulator</h1><p>Gunakan simulator untuk mencatat skenario dan melihat hasil perhitungan.</p></div>
+  <a class="project-workspace-link" href="#workspace">Buka alat</a>
+</section>
+<div id="workspace" class="project-workspace-body">
+
 
 <div class="container">
-  <h1>SMC Trading Simulator</h1>
+  <h2>SMC Trading Simulator</h2>
   <p class="subtitle">Expectancy • Equity Curve • SMC Journal</p>
 
   <div class="grid">
@@ -89,5 +104,6 @@
 </div>
 
 <script src="script.js"></script>
+</div>
 </body>
 </html>

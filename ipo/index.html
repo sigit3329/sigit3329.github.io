@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="project-workspace" data-project="finance">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -42,8 +42,23 @@
             }
         }
     </script>
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body class="bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800 min-h-screen text-slate-800 dark:text-slate-100 transition-colors duration-200">
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">IP</span><strong>IPO Tracker</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a>
+    </nav>
+  </div>
+</header>
+<section class="project-overview" aria-label="Pengantar proyek">
+  <div><p class="project-kicker">Sigit Berkarya</p><h1>IPO Tracker</h1><p>Pantau modal, hasil penjatahan, serta kinerja portofolio IPO.</p></div>
+  <a class="project-workspace-link" href="#workspace">Buka alat</a>
+</section>
+<div id="workspace" class="project-workspace-body">
+
 
     <!-- ==================== HEADER ==================== -->
     <header class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-md shadow-sm sticky top-0 z-40 border-b border-slate-200 dark:border-slate-700 transition-colors duration-200">
@@ -57,7 +72,7 @@
                         </svg>
                     </div>
                     <div>
-                        <h1 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">IPO Tracker Dashboard</h1>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">IPO Tracker Dashboard</h2>
                         <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">Pantau performa investasi IPO Anda</p>
                     </div>
                 </div>
@@ -393,5 +408,6 @@
 
     <!-- ==================== APP SCRIPT ==================== -->
     <script src="js/app.js"></script>
+</div>
 </body>
 </html>

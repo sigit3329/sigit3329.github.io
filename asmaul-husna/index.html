@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="system">
+<html lang="id" class="project-workspace" data-project="reading">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -111,15 +111,30 @@
     .btn.primary:hover{ filter: brightness(1.08); }
     details.card > summary:hover{ color: var(--primary); }
   </style>
+<link rel="stylesheet" href="/project-theme.css">
 </head>
 <body>
+<header class="project-bar">
+  <div class="project-bar-inner">
+    <div class="project-identity"><span class="project-monogram" aria-hidden="true">AH</span><strong>Asmaul Husna</strong></div>
+    <nav class="project-nav" aria-label="Navigasi proyek">
+      <a href="/">Portofolio</a>
+    </nav>
+  </div>
+</header>
+<section class="project-overview" aria-label="Pengantar proyek">
+  <div><p class="project-kicker">Sigit Berkarya</p><h1>Asmaul Husna</h1><p>Nadzom dan doa, dengan pengaturan ukuran huruf dan tema.</p></div>
+  <a class="project-workspace-link" href="#workspace">Buka alat</a>
+</section>
+<div id="workspace" class="project-workspace-body">
+
   <div class="container">
     <!-- Header -->
     <header class="header">
       <div class="left">
         <div class="avatar" aria-hidden="true">AH</div>
         <div>
-          <h1 class="title">Asmaul Husna</h1>
+          <h2 class="title">Asmaul Husna</h2>
           <p class="subtitle">Nadzom dan doa</p>
         </div>
       </div>
@@ -378,5 +393,6 @@ Kepada keluarganya dan sahabatnya sampai akhir zaman.
       });
     })();
   </script>
+</div>
 </body>
 </html>
