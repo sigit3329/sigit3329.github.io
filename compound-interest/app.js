@@ -1,4 +1,4 @@
-// app.js — Compound Interest (IDR) PLUS — PATCHED + LIVE GROUPING
+// app.js: Compound Interest (IDR) PLUS: PATCHED + LIVE GROUPING
 (function(){
   const html = document.documentElement;
   const stored = localStorage.getItem('theme');
@@ -198,7 +198,7 @@
   document.getElementById('compound').addEventListener('change', run);
 
   
-// CSV Download — aman, tidak ganggu kalkulator/grafik
+// CSV Download: aman, tidak ganggu kalkulator/grafik
 document.getElementById('csv').addEventListener('click', () => {
   // pastikan data terbaru
   run();

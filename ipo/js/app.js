@@ -411,7 +411,7 @@
                     ${maxCell(totals.hari, v => `${v} hari`)}
                 </td>
                 <td class="text-right font-bold text-purple-700 dark:text-purple-400">${formatRupiah(totals.equity)}</td>
-                <td class="text-center text-slate-400 dark:text-slate-500">—</td>
+                <td class="text-center text-slate-400 dark:text-slate-500">Tidak tersedia</td>
             </tr>
         `);
 

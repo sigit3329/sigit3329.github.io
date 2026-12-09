@@ -1,4 +1,4 @@
-// app.js — Perencana Dana Pendidikan (Rupiah)
+// app.js: Perencana Dana Pendidikan (Rupiah)
 (function(){
   const html = document.documentElement;
   const stored = localStorage.getItem('theme');

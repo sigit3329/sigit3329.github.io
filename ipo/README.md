@@ -1,6 +1,6 @@
 # IPO Tracker Dashboard
 
-Aplikasi dashboard untuk memantau modal, jumlah akun, profit, gain, dan equity dari berbagai emiten IPO. Berjalan sepenuhnya di **frontend** (HTML + CSS + Vanilla JS) tanpa backend, tanpa database server — cukup di-host di **GitHub Pages** secara gratis.
+Aplikasi dashboard untuk memantau modal, jumlah akun, profit, gain, dan equity dari berbagai emiten IPO. Berjalan sepenuhnya di **frontend** (HTML + CSS + Vanilla JS) tanpa backend, tanpa database server. Aplikasi dapat dihosting di **GitHub Pages**.
 
 ## ✨ Fitur
 

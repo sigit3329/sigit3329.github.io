@@ -1,4 +1,4 @@
-// app.js — Ducky Script → Arduino (Keyboard.h), modern UI
+// app.js: Ducky Script → Arduino (Keyboard.h), modern UI
 (function(){
   const html = document.documentElement;
   const stored = localStorage.getItem('theme');

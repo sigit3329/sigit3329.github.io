@@ -34,7 +34,7 @@ button, select { font: inherit; }
 .nav-inner nav { font-size: .9rem; }
 .control {
   appearance: none; min-height: 42px; min-width: 42px; display: inline-flex; align-items: center;
-  justify-content: center; padding: 7px 14px; border: 1px solid var(--line); border-radius: 8px;
+  justify-content: center; padding: 7px 14px; border: 1px solid var(--line); border-radius: 5px;
   background: var(--surface); color: var(--text); text-decoration: none; cursor: pointer;
 }
 .control:hover { border-color: var(--accent); }
@@ -42,8 +42,8 @@ button, select { font: inherit; }
 .intro { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: clamp(30px, 8vw, 110px); padding-block: clamp(40px, 7vw, 105px); }
 .context { margin: 0 0 14px; color: var(--muted); font-size: .92rem; }
 h1, h2, h3 { margin: 0; line-height: 1.13; }
-h1, h2 { letter-spacing: -.048em; }
-h1 { font-size: clamp(2.9rem, 7vw, 5.7rem); font-weight: 720; }
+h1, h2 { font-family: "Bahnschrift", system-ui, sans-serif; letter-spacing: -.035em; }
+h1 { font-size: clamp(3rem, 8vw, 6.3rem); font-weight: 680; }
 h2 { font-size: clamp(1.8rem, 4.5vw, 2.75rem); }
 .lead { max-width: 52ch; font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: var(--muted); margin: 20px 0 26px; }
 .product-photo { display: block; inline-size: 100%; block-size: auto; max-block-size: 380px; object-fit: contain; background: var(--stage); border-radius: 6px; padding: 12px; }
