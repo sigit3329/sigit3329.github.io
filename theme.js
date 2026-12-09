@@ -15,9 +15,10 @@
     function syncTheme() {
       const dark = root.dataset.theme === 'dark';
       if (button) {
-        button.textContent = dark ? 'Mode terang' : 'Mode gelap';
+        const label = dark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap';
         button.setAttribute('aria-pressed', String(dark));
-        button.setAttribute('aria-label', dark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap');
+        button.setAttribute('aria-label', label);
+        button.title = label;
       }
       frame?.contentWindow?.postMessage({ type: 'theme', value: root.dataset.theme }, location.origin);
     }

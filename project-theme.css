@@ -1,30 +1,34 @@
+@import url("/theme-controls.css");
+
 /* Shared portfolio project frame. Project-specific visuals and controls stay in their own stylesheets. */
 :root {
-  --project-bg: #f6f8fb;
+  --project-bg: hsl(var(--project-hue) 52% 97%);
   --project-surface: #fff;
-  --project-soft: #edf1f6;
+  --project-soft: hsl(var(--project-hue) 50% 94%);
   --project-text: #182234;
   --project-muted: #526077;
-  --project-border: #d9e1eb;
+  --project-border: hsl(var(--project-hue) 40% 86%);
   --project-hue: 214;
-  --project-accent: hsl(var(--project-hue) 68% 37%);
-  --project-action: hsl(var(--project-hue) 69% 36%);
-  --project-tint: hsl(var(--project-hue) 58% 94%);
-  --project-dot: hsl(var(--project-hue) 52% 49% / .21);
+  --project-accent: hsl(var(--project-hue) 73% 33%);
+  --project-action: hsl(var(--project-hue) 78% 37%);
+  --project-tint: hsl(var(--project-hue) 73% 91%);
+  --project-dot: hsl(var(--project-hue) 60% 46% / .27);
+  --project-wash: hsl(var(--project-hue) 75% 86% / .48);
   --project-width: 1120px;
   color-scheme: light;
 }
 :root[data-theme="dark"], :root.dark {
-  --project-bg: #15171b;
-  --project-surface: #20242b;
-  --project-soft: #262c35;
-  --project-text: #edf1f8;
-  --project-muted: #b6c1d2;
-  --project-border: #404957;
-  --project-accent: hsl(var(--project-hue) 83% 79%);
-  --project-action: hsl(var(--project-hue) 69% 38%);
-  --project-tint: hsl(var(--project-hue) 22% 24%);
-  --project-dot: hsl(var(--project-hue) 72% 73% / .19);
+  --project-bg: hsl(var(--project-hue) 30% 9%);
+  --project-surface: hsl(var(--project-hue) 28% 14%);
+  --project-soft: hsl(var(--project-hue) 29% 19%);
+  --project-text: #f3f7ff;
+  --project-muted: #b8c6da;
+  --project-border: hsl(var(--project-hue) 26% 29%);
+  --project-accent: hsl(var(--project-hue) 95% 74%);
+  --project-action: hsl(var(--project-hue) 78% 39%);
+  --project-tint: hsl(var(--project-hue) 39% 23%);
+  --project-dot: hsl(var(--project-hue) 85% 73% / .28);
+  --project-wash: hsl(var(--project-hue) 54% 21% / .65);
   color-scheme: dark;
 }
 :root[data-project="water"] { --project-hue: 203; }
@@ -100,8 +104,8 @@
   height: 34px;
   flex: 0 0 34px;
   border-radius: 8px;
-  background: var(--project-tint);
-  color: var(--project-accent);
+  background: var(--project-action);
+  color: #fff;
   font-weight: 780;
 }
 .project-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; }
@@ -128,8 +132,9 @@
   align-items: center;
   gap: clamp(22px, 4.4vw, 48px);
   padding-block: clamp(34px, 6vw, 66px);
-  background-image: radial-gradient(circle, var(--project-dot) 1px, transparent 1px);
-  background-size: 22px 22px;
+  background-image: radial-gradient(circle, var(--project-dot) 1px, transparent 1px),
+    radial-gradient(ellipse at 86% 40%, var(--project-wash), transparent 65%);
+  background-size: 22px 22px, 100% 100%;
 }
 .project-page header.hero { display: block; padding: 0; background: none; }
 .project-page .project-overview h1,
@@ -165,7 +170,10 @@
   background: var(--project-surface);
   border-color: var(--project-border);
 }
-.project-page .panel { background: var(--project-surface); border-color: var(--project-border); }
+.project-page .panel {
+  background: linear-gradient(143deg, color-mix(in srgb, var(--project-tint) 54%, var(--project-surface)), var(--project-surface) 72%);
+  border-color: var(--project-border);
+}
 .project-page[data-project="health"] :is(.mock,.card,.feature-card) { background: var(--project-surface); color: var(--project-text); }
 .project-page[data-project="health"] .section :is(h2,h3) { color: var(--project-text); }
 .project-page .product-photo { background: var(--project-soft); }

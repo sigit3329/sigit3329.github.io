@@ -29,16 +29,18 @@
     const dark = root.dataset.theme === 'dark';
     context.lineCap = 'round';
     context.lineJoin = 'round';
-    const spacing = width < 600 ? 148 : 192;
+    const narrow = width < 640;
+    const spacing = narrow ? 112 : 168;
+    const visibility = narrow ? (dark ? .30 : .25) : (dark ? .24 : .18);
     for (let row = 0; row * spacing < height + spacing; row++) {
       for (let column = 0; column * spacing < width + spacing; column++) {
-        const x = column * spacing + (row % 2 ? 20 : 69);
-        const y = row * spacing + 52 + (column % 2 ? 19 : 0);
+        const x = column * spacing + (row % 2 ? 17 : 51);
+        const y = row * spacing + 45 + (column % 2 ? 16 : 0);
         const motif = motifs[(row * 3 + column) % motifs.length];
         const distance = pointer ? Math.hypot(x - pointer.x, y - pointer.y) : Infinity;
         const focus = Math.max(0, 1 - distance / (spacing * .9));
-        context.lineWidth = 1.1;
-        context.strokeStyle = `hsla(${motif.hue},58%,${dark ? 67 : 38}%,${.065 + focus * .32})`;
+        context.lineWidth = narrow ? 1.2 : 1.05;
+        context.strokeStyle = `hsla(${motif.hue},78%,${dark ? 72 : 34}%,${visibility + focus * .38})`;
         context.beginPath();
         context.moveTo(x - 65, y - 45);
         context.lineTo(x - 40, y - 45);
@@ -58,7 +60,7 @@
         context.save();
         context.translate(x - 30, y - 30);
         context.scale(1 + focus * .12, 1 + focus * .12);
-        context.lineWidth = 1.45;
+        context.lineWidth = narrow ? 1.65 : 1.5;
         context.stroke(motif.shape);
         context.restore();
       }
