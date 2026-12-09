@@ -4,3 +4,15 @@
 .project-photo img { display: block; width: 100%; height: auto; max-height: 510px; object-fit: contain; object-position: left center; }
 .project-photo figcaption, .project-proof .section-copy { margin-top: 10px; color: var(--muted, inherit); max-width: 72ch; }
 .project-photo a, .project-proof a { text-decoration: underline; text-underline-offset: .2em; }
+.project-intro { grid-template-columns: minmax(0,.96fr) minmax(0,1.04fr); gap: clamp(24px, 5vw, 75px); }
+.project-intro .project-photo { margin: 0; }
+.project-intro .project-photo img { border-radius: 10px; }
+.project-intro .project-photo figcaption { font-size: .82rem; }
+.system-paths { margin: 24px 0 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.system-paths div { display: grid; grid-template-columns: minmax(145px, .65fr) minmax(0, 2fr); gap: 6px 20px; padding: 13px 16px; }
+.system-paths div + div { border-top: 1px solid var(--line); }
+.system-paths dt { font-weight: 670; }
+.system-paths dd { margin: 0; color: var(--muted); }
+@media (max-width: 690px) {
+  .project-intro, .system-paths div { grid-template-columns: minmax(0,1fr); }
+}
