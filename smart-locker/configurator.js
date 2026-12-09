@@ -12,6 +12,9 @@
   const dimensions = document.getElementById('dimensions');
   const doorCount = document.getElementById('door-count');
   const cabinetCount = document.getElementById('cabinet-count');
+  const controllerForm = document.getElementById('controller-form');
+  const controllerPicker = document.getElementById('controller-slot');
+  const controllerPosition = document.getElementById('controller-position');
   const initialView = { yaw: -25, tilt: -10 };
   let view = { ...initialView };
   let modelWidth = 0;
@@ -19,6 +22,7 @@
   let drag = null;
   let suppressClick = false;
   let frame = 0;
+  let controllerSlot = 0;
 
   function drawView() {
     if (frame) return;
@@ -48,11 +52,23 @@
     for (let index = 0; index < count; index++) {
       const compartment = document.createElement('div');
       compartment.className = 'compartment';
+      const number = firstDoor + index;
+      if (number === controllerSlot) {
+        compartment.classList.add('controller-bay');
+        compartment.setAttribute('role', 'img');
+        compartment.setAttribute('aria-label', 'Tablet kontrol utama di slot ' + number);
+        const tablet = document.createElement('span');
+        tablet.className = 'cabinet-tablet';
+        tablet.textContent = 'CTRL';
+        compartment.append(tablet);
+        front.append(compartment);
+        continue;
+      }
       const door = document.createElement('button');
       door.type = 'button';
       door.className = 'door';
-      door.textContent = String(firstDoor + index).padStart(2, '0');
-      door.setAttribute('aria-label', 'Pintu ' + (firstDoor + index));
+      door.textContent = String(number).padStart(2, '0');
+      door.setAttribute('aria-label', 'Pintu ' + number);
       door.setAttribute('aria-pressed', 'false');
       compartment.append(door);
       front.append(compartment);
@@ -62,6 +78,11 @@
 
   function rebuild() {
     const selected = picker.value === 'pair' ? [layouts[12], layouts[20]] : [layouts[picker.value]];
+    const totalSlots = selected.reduce((total, layout) => total + layout.columns * layout.rows, 0);
+    if (controllerSlot > totalSlots) controllerSlot = 0;
+    const positions = Array.from({ length: totalSlots }, (_, index) => new Option('Slot ' + (index + 1), index + 1));
+    controllerPicker.replaceChildren(new Option('Tanpa tablet', 0), ...positions);
+    controllerPicker.value = String(controllerSlot);
     const gap = 14;
     modelWidth = selected.reduce((width, layout) => width + layout.width, 0) + gap * (selected.length - 1);
     modelHeight = Math.max(...selected.map(layout => layout.height));
@@ -75,8 +96,10 @@
     });
     scene.replaceChildren(...cabinets);
     dimensions.textContent = selected.map(layout => `${layout.columns} kolom × ${layout.rows} baris`).join(' + ');
-    doorCount.textContent = nextDoor - 1;
+    doorCount.textContent = totalSlots - Number(controllerSlot > 0);
     cabinetCount.textContent = selected.length + ' unit';
+    const cabinetNumber = controllerSlot > selected[0].columns * selected[0].rows ? 2 : 1;
+    controllerPosition.textContent = controllerSlot ? `Slot ${controllerSlot} · Kabinet ${cabinetNumber}` : 'Tanpa tablet';
     fit();
   }
 
@@ -144,6 +167,11 @@
     door.setAttribute('aria-pressed', String(door.getAttribute('aria-pressed') !== 'true'));
   });
   picker.addEventListener('change', rebuild);
+  controllerForm.addEventListener('submit', event => {
+    event.preventDefault();
+    controllerSlot = Number(controllerPicker.value);
+    rebuild();
+  });
   new ResizeObserver(fit).observe(viewport);
   rebuild();
 })();

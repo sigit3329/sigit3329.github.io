@@ -1,92 +1,124 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BEVISAT | Sigit Berkarya</title>
-<meta name="description" content="BEVISAT adalah proyek sistem keselamatan pengunjung pantai. Kontribusi saya mencakup dokumentasi perangkat dan bahan persiapan uji untuk tim.">
-<meta name="theme-color" content="#16a34a">
+<title>Smart BEVISAT: Dokumentasi &amp; Uji RF LoRa | Sigit Berkarya</title>
+<meta name="theme-color" content="#254872">
 <link rel="icon" href="../logo.png" type="image/png">
-<link rel="stylesheet" href="../vehicle-counting/style.css">
+<script src="../theme.js"></script>
+<link rel="stylesheet" href="../smart-locker/locker.css?v=3">
+<meta name="description" content="Kontribusi Muhammad Sigit Nugroho pada Smart BEVISAT, sistem keselamatan pantai Universitas AMIKOM Yogyakarta. Panduan perakitan, datasheet, serta persiapan uji RF LoRa dan EMC.">
+<meta name="author" content="Muhammad Sigit Nugroho">
 <link rel="canonical" href="https://sigitberkarya.com/bevisat/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sigit Berkarya">
 <meta property="og:url" content="https://sigitberkarya.com/bevisat/">
-<meta property="og:title" content="BEVISAT | Dokumentasi dan Persiapan Uji">
-<meta property="og:description" content="Panduan perakitan, datasheet, dan persiapan uji RF LoRa dan EMC.">
-<meta property="og:image" content="https://sigitberkarya.com/logo.png">
+<meta property="og:title" content="Smart BEVISAT: Dokumentasi &amp; Uji RF LoRa | Sigit Berkarya">
+<meta property="og:description" content="Kontribusi Muhammad Sigit Nugroho pada Smart BEVISAT, sistem keselamatan pantai Universitas AMIKOM Yogyakarta. Panduan perakitan, datasheet, serta persiapan uji RF LoRa dan EMC.">
+<meta property="og:image" content="https://sigitberkarya.com/bevisat/bevisat-box.jpg">
+<meta property="og:locale" content="id_ID">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://sigitberkarya.com/bevisat/#page",
+      "url": "https://sigitberkarya.com/bevisat/",
+      "name": "Smart BEVISAT: Dokumentasi & Uji RF LoRa | Sigit Berkarya",
+      "description": "Kontribusi Muhammad Sigit Nugroho pada Smart BEVISAT, sistem keselamatan pantai Universitas AMIKOM Yogyakarta. Panduan perakitan, datasheet, serta persiapan uji RF LoRa dan EMC.",
+      "inLanguage": "id-ID",
+      "author": {
+        "@id": "https://sigitberkarya.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://sigitberkarya.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://sigitberkarya.com/bevisat/bevisat-box.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://sigitberkarya.com/bevisat/#breadcrumb"
+      },
+      "dateModified": "2026-12-10",
+      "citation": "https://amikom.ac.id/mengenal-peraih-pendanaan-kemdiktisaintek-2026-inovasi-sistem-cerdas-keselamatan-pantai/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sigitberkarya.com/#person",
+      "name": "Muhammad Sigit Nugroho",
+      "alternateName": "Sigit Berkarya",
+      "url": "https://sigitberkarya.com/#about"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sigitberkarya.com/bevisat/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sigit Berkarya",
+          "item": "https://sigitberkarya.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Smart BEVISAT: Dokumentasi & Uji RF LoRa",
+          "item": "https://sigitberkarya.com/bevisat/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../project-details.css">
 </head>
 <body>
-
-<div class="topbar">
-  <div class="topbar-inner">
-    <a class="brand-mark" href="#top">
-      <span class="logo-dot">BV</span>
-      <span class="name">BEVISAT<small>Dokumentasi Teknik &amp; Persiapan Uji</small></span>
-    </a>
-    <a class="back-link" href="../">&larr; Kembali ke portofolio</a>
-  </div>
-</div>
-
-<main id="top">
-  <div class="container">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Dokumentasi Teknik &amp; Persiapan Uji</p>
-        <h1>Mendokumentasikan perakitan dan persiapan uji BEVISAT.</h1>
-        <p class="lead">BEVISAT adalah proyek sistem keselamatan pengunjung pantai. Kontribusi saya mencakup dokumentasi perangkat dan bahan persiapan uji untuk tim.</p>
-        <div class="hero-tags">
-          <span class="tag">Dokumentasi teknik</span>
-          <span class="tag">LoRa</span>
-          <span class="tag">RF</span>
-          <span class="tag">EMC</span>
-        </div>
-        <div class="hero-cta-row">
-          <a class="btn primary" href="#pekerjaan">Lihat Pekerjaan</a>
-          <a class="btn" href="../">Kembali ke Portofolio</a>
-        </div>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../">Sigit Berkarya</a>
+      <nav aria-label="Navigasi studi kasus">
+        <a href="#pekerjaan">Kontribusi</a>
+        <button class="control" type="button" id="themeToggle">Mode gelap</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <p class="context">Dokumentasi teknik · Persiapan uji</p>
+        <h1>Smart BEVISAT</h1>
+        <p class="lead">Smart BEVISAT adalah proyek sistem keselamatan pengunjung pantai dari Universitas AMIKOM Yogyakarta. Saya menyiapkan dokumentasi perangkat, panduan perakitan, dan materi persiapan pengujian untuk tim.</p>
+        <a class="control primary" href="#pekerjaan">Lihat kontribusi</a>
       </div>
-      <div class="status-card">
-        <p class="kicker">Status</p>
-        <h2>Dokumentasi dan persiapan pengujian</h2>
-        <p>Lingkup ini mencakup persiapan perangkat dan prosedur uji. Hasil pengujian dan status sertifikasi berada di luar lingkup studi kasus ini.</p>
-      </div>
+      <figure class="project-photo"><img src="bevisat-box.jpg" width="1280" height="720" decoding="async" alt="Box perangkat Smart BEVISAT dengan panel konektor"><figcaption>Foto perangkat dari arsip kerja. Latar belakang proyek tersedia di <a href="https://amikom.ac.id/mengenal-peraih-pendanaan-kemdiktisaintek-2026-inovasi-sistem-cerdas-keselamatan-pantai/">publikasi resmi Universitas AMIKOM Yogyakarta</a>.</figcaption></figure>
     </section>
 
     <section class="section" id="pekerjaan">
-      <div class="section-head">
-        <h2>Lingkup Pekerjaan</h2>
-      </div>
-      <div class="grid-3">
-        <div class="panel">
+      <h2>Kontribusi Muhammad Sigit Nugroho</h2>
+      <div class="layers">
+        <article>
           <h3>Panduan perakitan</h3>
           <p>Menyusun urutan perakitan dan identifikasi port, konektor, serta catu daya.</p>
-        </div>
-        <div class="panel">
-          <h3>Datasheet perangkat</h3>
-          <p>Mendokumentasikan spesifikasi perangkat dan antarmukanya, serta menyiapkan label perangkat dan konektor.</p>
-        </div>
-        <div class="panel">
-          <h3>Persiapan uji RF dan EMC</h3>
-          <p>Menyiapkan panduan konfigurasi dan langkah uji RF LoRa dan EMC, serta firmware pendukung untuk uji radio.</p>
-        </div>
+        </article>
+        <article>
+          <h3>Datasheet dan label perangkat</h3>
+          <p>Mendokumentasikan spesifikasi dan antarmuka perangkat, serta menyiapkan label untuk perangkat dan konektornya.</p>
+        </article>
+        <article>
+          <h3>Persiapan uji RF LoRa dan EMC</h3>
+          <p>Menyiapkan panduan konfigurasi, langkah uji, dan firmware pendukung untuk uji radio.</p>
+        </article>
       </div>
     </section>
 
     <section class="section">
-      <div class="section-head">
-        <h2>Kontribusi Saya</h2>
-        <p>Saya menyiapkan dokumen perakitan, datasheet, label, dan materi pendukung pengujian untuk membantu tim menyiapkan perangkat dan menjalankan langkah uji secara konsisten.</p>
-      </div>
+      <h2>Diskusikan proyek serupa</h2>
+      <p class="section-copy"><a href="mailto:msigit.n12@gmail.com">Hubungi Muhammad Sigit Nugroho</a> untuk diskusi dokumentasi perangkat IoT, integrasi LoRa, dan persiapan pengujian.</p>
     </section>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <p>BEVISAT, studi kasus oleh Muhammad Sigit Nugroho. <a href="../">Kembali ke portofolio</a></p>
-  </div>
-</footer>
-
+  </main>
+  <footer class="wrap footer"><a href="../">Kembali ke portofolio</a> <span>Sigit Berkarya</span></footer>
 </body>
 </html>

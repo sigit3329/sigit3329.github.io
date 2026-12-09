@@ -3,20 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PurityFlow, Smart Water Refill Controller</title>
-<meta name="description" content="PurityFlow, IoT Water Quality Monitoring & Automated Refill System. Kontrol pengisian galon otomatis berbasis ESP32 dengan monitoring TDS, backend Laravel, REST API, dan web dashboard.">
+<title>PurityFlow: Kontrol Isi Galon &amp; Monitoring TDS | Sigit Berkarya</title>
 <meta name="theme-color" content="#0284c7">
 <link rel="icon" href="../logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script defer src="app.js"></script>
+<meta name="description" content="PurityFlow oleh Muhammad Sigit Nugroho. Kontrol pengisian galon otomatis dengan ESP32, pemantauan sensor TDS, backend Laravel, dan demo dashboard.">
+<meta name="author" content="Muhammad Sigit Nugroho">
+<link rel="canonical" href="https://sigitberkarya.com/purityflow/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sigit Berkarya">
 <meta property="og:url" content="https://sigitberkarya.com/purityflow/">
-<meta property="og:title" content="PurityFlow | Otomasi Pengisian Galon">
-<meta property="og:description" content="Demo kontrol pengisian galon berbasis ESP32, sensor TDS, dan dashboard.">
-<meta property="og:image" content="https://sigitberkarya.com/logo.png">
-<link rel="canonical" href="https://sigitberkarya.com/purityflow/">
+<meta property="og:title" content="PurityFlow: Kontrol Isi Galon &amp; Monitoring TDS | Sigit Berkarya">
+<meta property="og:description" content="PurityFlow oleh Muhammad Sigit Nugroho. Kontrol pengisian galon otomatis dengan ESP32, pemantauan sensor TDS, backend Laravel, dan demo dashboard.">
+<meta property="og:image" content="https://sigitberkarya.com/purityflow/purityflow-panel.jpg">
+<meta property="og:locale" content="id_ID">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://sigitberkarya.com/purityflow/#page",
+      "url": "https://sigitberkarya.com/purityflow/",
+      "name": "PurityFlow: Kontrol Isi Galon & Monitoring TDS | Sigit Berkarya",
+      "description": "PurityFlow oleh Muhammad Sigit Nugroho. Kontrol pengisian galon otomatis dengan ESP32, pemantauan sensor TDS, backend Laravel, dan demo dashboard.",
+      "inLanguage": "id-ID",
+      "author": {
+        "@id": "https://sigitberkarya.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://sigitberkarya.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://sigitberkarya.com/purityflow/purityflow-panel.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://sigitberkarya.com/purityflow/#breadcrumb"
+      },
+      "dateModified": "2026-12-10"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sigitberkarya.com/#person",
+      "name": "Muhammad Sigit Nugroho",
+      "alternateName": "Sigit Berkarya",
+      "url": "https://sigitberkarya.com/#about"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sigitberkarya.com/purityflow/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sigit Berkarya",
+          "item": "https://sigitberkarya.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PurityFlow: Kontrol Isi Galon & Monitoring TDS",
+          "item": "https://sigitberkarya.com/purityflow/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../project-details.css">
 </head>
 <body>
 
@@ -35,7 +92,7 @@
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">IoT Water Quality Monitoring &amp; Automated Refill System</p>
-        <h1>Kontrol pengisian galon otomatis, berbasis waktu dan dipantau lewat kualitas air.</h1>
+        <h1>PurityFlow, pengisian galon otomatis dan pemantauan TDS</h1>
         <p class="lead">PurityFlow mengatur proses pengisian air galon di depot secara otomatis: durasi pengisian konsisten, kualitas air dipantau lewat Gravity Analog TDS Sensor secara real-time, dan data TDS beserta jumlah galon yang sudah terisi dikirim ke backend lewat REST API untuk dipantau lewat web dashboard.</p>
         <div class="hero-tags">
           <span class="tag">ESP32</span>
@@ -333,6 +390,15 @@
       </div>
       <div class="endpoint">/PurityFlow/public/values/{tds}/{total}</div>
     </section>
+    <section class="section project-proof">
+      <h2>Panel kontrol PurityFlow</h2>
+      <figure class="project-photo"><img src="purityflow-panel.jpg" width="825" height="1100" loading="lazy" decoding="async" alt="Panel PurityFlow dengan layar LCD dan pengatur putar"><figcaption>Foto panel PurityFlow dari arsip proyek. Simulasi browser memperagakan alur kerja panel.</figcaption></figure>
+    </section>
+    <section class="section project-proof">
+      <h2>Diskusikan proyek serupa</h2>
+      <p class="section-copy">Oleh Muhammad Sigit Nugroho dari <a href="../#about">Sigit Berkarya</a>. <a href="mailto:msigit.n12@gmail.com">Hubungi Muhammad Sigit Nugroho</a> untuk diskusi teknis.</p>
+    </section>
+
   </div>
 </main>
 

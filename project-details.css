@@ -1,0 +1,6 @@
+.project-proof { margin-block: 32px; }
+.project-proof h2 { margin-bottom: 14px; }
+.project-photo { margin: 18px 0 0; max-width: 690px; }
+.project-photo img { display: block; width: 100%; height: auto; max-height: 510px; object-fit: contain; object-position: left center; }
+.project-photo figcaption, .project-proof .section-copy { margin-top: 10px; color: var(--muted, inherit); max-width: 72ch; }
+.project-photo a, .project-proof a { text-decoration: underline; text-underline-offset: .2em; }

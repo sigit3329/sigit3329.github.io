@@ -3,15 +3,76 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Smart Locker | Konfigurasi, Varian, dan Estimasi Harga</title>
-  <meta name="description" content="Bandingkan varian Smart Locker dan putar model kabinet 3D untuk 6, 12, 16, 20, dan 24 pintu.">
-  <meta property="og:title" content="Smart Locker | Katalog dan Konfigurator 3D">
-  <meta property="og:image" content="https://sigitberkarya.com/smart-locker/loker-bagus-929x1024.png">
-  <link rel="canonical" href="https://sigitberkarya.com/smart-locker/">
+  <title>Smart Locker RFID, Varian &amp; Simulator 3D | Sigit Berkarya</title>
   <link rel="icon" href="../logo.png">
   <script src="../theme.js"></script>
-  <link rel="stylesheet" href="locker.css">
-  <script defer src="configurator.js"></script>
+  <link rel="stylesheet" href="locker.css?v=3">
+  <script defer src="configurator.js?v=3"></script>
+<meta name="description" content="Smart Locker RFID dengan opsi panel tablet dan dashboard. Bandingkan varian, estimasi harga, dan susunan 6–24 pintu di simulator 3D.">
+<meta name="author" content="Muhammad Sigit Nugroho">
+<link rel="canonical" href="https://sigitberkarya.com/smart-locker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sigit Berkarya">
+<meta property="og:url" content="https://sigitberkarya.com/smart-locker/">
+<meta property="og:title" content="Smart Locker RFID, Varian &amp; Simulator 3D | Sigit Berkarya">
+<meta property="og:description" content="Smart Locker RFID dengan opsi panel tablet dan dashboard. Bandingkan varian, estimasi harga, dan susunan 6–24 pintu di simulator 3D.">
+<meta property="og:image" content="https://sigitberkarya.com/smart-locker/smart-locker-arsip.jpg">
+<meta property="og:locale" content="id_ID">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://sigitberkarya.com/smart-locker/#page",
+      "url": "https://sigitberkarya.com/smart-locker/",
+      "name": "Smart Locker RFID, Varian & Simulator 3D | Sigit Berkarya",
+      "description": "Smart Locker RFID dengan opsi panel tablet dan dashboard. Bandingkan varian, estimasi harga, dan susunan 6–24 pintu di simulator 3D.",
+      "inLanguage": "id-ID",
+      "author": {
+        "@id": "https://sigitberkarya.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://sigitberkarya.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://sigitberkarya.com/smart-locker/smart-locker-arsip.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://sigitberkarya.com/smart-locker/#breadcrumb"
+      },
+      "dateModified": "2026-12-10"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sigitberkarya.com/#person",
+      "name": "Muhammad Sigit Nugroho",
+      "alternateName": "Sigit Berkarya",
+      "url": "https://sigitberkarya.com/#about"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sigitberkarya.com/smart-locker/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sigit Berkarya",
+          "item": "https://sigitberkarya.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Smart Locker RFID, Varian & Simulator 3D",
+          "item": "https://sigitberkarya.com/smart-locker/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../project-details.css">
 </head>
 <body>
   <header class="site-nav">
@@ -29,7 +90,7 @@
     <section class="intro" aria-labelledby="judul">
       <div>
         <p class="context">Sistem penyimpanan elektronik</p>
-        <h1 id="judul">Smart Locker</h1>
+        <h1 id="judul">Smart Locker RFID</h1>
         <p class="lead">Kabinet untuk penitipan barang dan penyimpanan peralatan, dengan akses RFID, panel pengelolaan lokal, atau dashboard sesuai kebutuhan lokasi.</p>
         <div class="actions">
           <a class="control primary" href="#konfigurasi">Coba konfigurator</a>
@@ -71,6 +132,20 @@
             <div><dt>Jumlah pintu</dt><dd id="door-count">12</dd></div>
             <div><dt>Kabinet</dt><dd id="cabinet-count">1 unit</dd></div>
           </dl>
+          <form class="controller-form" id="controller-form">
+            <label for="controller-slot">Posisi tablet kontrol</label>
+            <div class="controller-fields">
+              <select id="controller-slot" aria-describedby="controller-help">
+                <option value="0">Tanpa tablet</option>
+              </select>
+              <button class="control" type="submit">Terapkan</button>
+            </div>
+            <p class="note" id="controller-help">Tablet menggantikan satu pintu pada slot yang dipilih.</p>
+          </form>
+          <table class="controller-summary" aria-live="polite">
+            <caption>Panel kontrol utama</caption>
+            <tbody><tr><th scope="row">Posisi</th><td id="controller-position">Tanpa tablet</td></tr></tbody>
+          </table>
           <p class="note">Model ini memakai proporsi ilustratif. Ukuran aktual kabinet dan kompartemen ditentukan saat pemesanan.</p>
         </div>
       </div>
@@ -104,6 +179,15 @@
       <a class="control primary" href="mailto:smartlocker.id@gmail.com?subject=Penawaran%20Smart%20Locker">Email SmartLocker</a>
       <a class="text-link" href="https://www.instagram.com/smartlocker.id/">Instagram</a>
     </section>
+    <section class="section project-proof">
+      <h2>Dokumentasi Smart Locker</h2>
+      <figure class="project-photo"><img src="smart-locker-arsip.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Tiga kabinet Smart Locker dengan panel akses di bagian depan"><figcaption>Foto Smart Locker dari arsip proyek Muhammad Sigit Nugroho.</figcaption></figure>
+    </section>
+    <section class="section project-proof">
+      <h2>Diskusikan proyek serupa</h2>
+      <p class="section-copy">Oleh Muhammad Sigit Nugroho dari <a href="../#about">Sigit Berkarya</a>. <a href="mailto:msigit.n12@gmail.com">Hubungi Muhammad Sigit Nugroho</a> untuk diskusi teknis.</p>
+    </section>
+
   </main>
   <footer class="wrap footer"><a href="../">Kembali ke portofolio</a> <span>Sigit Berkarya</span></footer>
 </body>
