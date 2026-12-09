@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Locker Controller 12 Kanal | Sigit Berkarya</title>
+<meta name="description" content="Proyek ini mencakup pengembangan PCB untuk mengendalikan 12 kanal loker dan integrasi dashboard untuk membaca status board melalui gateway RS485 dan MQTT.">
+<meta name="theme-color" content="#16a34a">
+<link rel="icon" href="../logo.png" type="image/png">
+<link rel="stylesheet" href="../vehicle-counting/style.css">
+<link rel="canonical" href="https://sigitberkarya.com/smart-locker-controller/">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand-mark" href="#top">
+      <span class="logo-dot">SL</span>
+      <span class="name">Smart Locker Controller 12 Kanal<small>Studi Kasus Embedded &amp; IoT</small></span>
+    </a>
+    <a class="back-link" href="../">&larr; Kembali ke portofolio</a>
+  </div>
+</div>
+
+<main id="top">
+  <div class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Studi Kasus Embedded &amp; IoT</p>
+        <h1>Merancang controller loker 12 kanal dan menguji jalur baca status.</h1>
+        <p class="lead">Proyek ini mencakup pengembangan PCB untuk mengendalikan 12 kanal loker dan integrasi dashboard untuk membaca status board melalui gateway RS485 dan MQTT.</p>
+        <div class="hero-tags">
+          <span class="tag">ESP32</span>
+          <span class="tag">KiCad</span>
+          <span class="tag">RS485</span>
+          <span class="tag">MQTT</span>
+          <span class="tag">Dashboard</span>
+        </div>
+        <div class="hero-cta-row">
+          <a class="btn primary" href="#pekerjaan">Lihat Pekerjaan</a>
+          <a class="btn" href="../smart-locker/">Lihat Varian Produk</a>
+        </div>
+      </div>
+      <div class="status-card">
+        <p class="kicker">Status</p>
+        <h2>Jalur status teruji, PCB dalam tahap prototipe</h2>
+        <p>Pemeriksaan KiCad selesai pada revisi P01. Kecocokan fisik komponen dan kinerja rangkaian pada PCB revisi tersebut masih perlu divalidasi di meja uji.</p>
+      </div>
+    </section>
+
+    <section class="section" id="pekerjaan">
+      <div class="section-head">
+        <h2>Lingkup Pekerjaan</h2>
+      </div>
+      <div class="grid-3">
+        <div class="panel">
+          <h3>Controller 12 kanal</h3>
+          <p>Skematik, layout PCB, dan BOM disusun dalam beberapa revisi. Salah satu keputusan desainnya adalah menyiapkan interlock agar aktivasi kanal bisa dibatasi pada sisi hardware.</p>
+        </div>
+        <div class="panel">
+          <h3>Jalur data dua arah</h3>
+          <p>Dashboard mengirim permintaan lewat MQTT over WebSocket. Gateway meneruskannya ke board melalui RS485, lalu mengembalikan balasan board ke dashboard.</p>
+        </div>
+        <div class="panel">
+          <h3>Bukti pengujian</h3>
+          <p>Uji baca status kanal 1 menerima balasan dari board melalui jalur dashboard. Pemeriksaan ERC dan DRC pada revisi prototipe P01 mencatat masing-masing nol temuan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Kontribusi Saya</h2>
+        <p>Saya merumuskan kebutuhan controller, mengarahkan iterasi PCB dan peninjauan BOM, serta memverifikasi alur baca status dan menyiapkan panduan integrasi. Uji komunikasi memakai board yang tersedia saat integrasi.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Smart Locker Controller 12 Kanal, studi kasus oleh Muhammad Sigit Nugroho. <a href="../">Kembali ke portofolio</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
