@@ -85,6 +85,7 @@
 <meta name="twitter:image:alt" content="Cuplikan atau ilustrasi antarmuka Gesture Wearable dan simbol Sigit Berkarya">
   <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
+  <link rel="stylesheet" href="../project-contributions.css">
 </head>
 <body>
 
@@ -253,12 +254,22 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section project-contribution" id="kontribusi" aria-labelledby="kontribusi-judul">
       <div class="section-head">
-        <p class="kicker">Kontribusi Saya</p>
-        <h2>Peran dalam pengembangan sistem ini</h2>
+        <p class="kicker">Kontribusi saya</p>
+        <h2 id="kontribusi-judul">Integrasi sensor EMG dan IMU pada prototipe wearable</h2>
       </div>
-      <p style="color:var(--muted); font-size:15.5px; max-width:70ch; margin:0;">Saya merancang akuisisi sinyal dari sensor EMG dan IMU secara bersamaan, mengembangkan pemrosesan sinyal di ESP32, serta mempertimbangkan aspek power management untuk perangkat wearable ini.</p>
+      <p class="project-contribution-summary">Saya merancang prototipe yang menggabungkan sinyal otot dan gerakan untuk pengembangan sistem pengenalan gestur.</p>
+      <div class="project-contribution-grid">
+        <div>
+          <h3>Akuisisi dua sensor</h3>
+          <p>Saya menyusun pembacaan EMG dan data gerak dari IMU BMI160 secara bersamaan pada ESP32.</p>
+        </div>
+        <div>
+          <h3>Integrasi perangkat</h3>
+          <p>Saya merancang pemrosesan data di ESP32 dan mempertimbangkan kebutuhan daya untuk pengoperasian prototipe wearable.</p>
+        </div>
+      </div>
     </section>
 
     <section class="section">

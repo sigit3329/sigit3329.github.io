@@ -85,6 +85,7 @@
 <meta name="twitter:image:alt" content="Foto perangkat uji Temperature Sensor dan Kalman Filter dengan logo Sigit Berkarya">
   <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
+  <link rel="stylesheet" href="../project-contributions.css">
 </head>
 <body>
 
@@ -261,12 +262,22 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section project-contribution" id="kontribusi" aria-labelledby="kontribusi-judul">
       <div class="section-head">
-        <p class="kicker">Kontribusi Saya</p>
-        <h2>Peran dalam pengembangan sistem ini</h2>
+        <p class="kicker">Kontribusi saya</p>
+        <h2 id="kontribusi-judul">Pengembangan akuisisi data dan evaluasi filter Kalman</h2>
       </div>
-      <p style="color:var(--muted); font-size:15.5px; max-width:70ch; margin:0;">Saya membangun jalur akuisisi data dari beberapa sensor suhu sekaligus, mengimplementasikan Kalman Filter untuk signal smoothing, serta menyiapkan visualisasi dan ekspor data untuk membandingkan data mentah dengan data hasil filter.</p>
+      <p class="project-contribution-summary">Saya mengembangkan sistem berbasis ESP32 untuk membandingkan pembacaan beberapa sensor suhu dan mengamati pengaruh filter Kalman.</p>
+      <div class="project-contribution-grid">
+        <div>
+          <h3>Pengolahan sinyal</h3>
+          <p>Saya menyiapkan pembacaan sensor dan menerapkan filter Kalman agar sinyal mentah dan hasil filtrasi dapat dibandingkan.</p>
+        </div>
+        <div>
+          <h3>Analisis pengujian</h3>
+          <p>Saya membangun dashboard dengan grafik dan ekspor data untuk meninjau hasil uji serta mendokumentasikan alat dan hasil pengukuran.</p>
+        </div>
+      </div>
     </section>
 
     <section class="section project-proof" id="dokumentasi-uji">

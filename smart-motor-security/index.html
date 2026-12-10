@@ -85,6 +85,7 @@
 <meta name="twitter:image:alt" content="Cuplikan demo prototipe Motor IoT dengan sepeda motor, ponsel, dan logo Sigit Berkarya">
   <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
+  <link rel="stylesheet" href="../project-contributions.css">
 </head>
 <body>
 
@@ -265,12 +266,22 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section project-contribution" id="kontribusi" aria-labelledby="kontribusi-judul">
       <div class="section-head">
-        <p class="kicker">Kontribusi Saya</p>
-        <h2>Peran dalam pengembangan sistem ini</h2>
+        <p class="kicker">Kontribusi saya</p>
+        <h2 id="kontribusi-judul">Pengembangan autentikasi dan logika penguncian motor</h2>
       </div>
-      <p style="color:var(--muted); font-size:15.5px; max-width:70ch; margin:0;">Saya mengembangkan logika kontrol akses dari dua sumber input (RFID dan RF), penyimpanan status kunci yang persisten di EEPROM, serta integrasi keseluruhan sistem keamanan berbasis embedded ini.</p>
+      <p class="project-contribution-summary">Saya mengembangkan prototipe keamanan motor dengan akses RFID dan kendali melalui remote.</p>
+      <div class="project-contribution-grid">
+        <div>
+          <h3>Integrasi dua jalur akses</h3>
+          <p>Saya mengintegrasikan pembaca RFID PN532 dan penerima RF 433 MHz dengan logika akses pada mikrokontroler.</p>
+        </div>
+        <div>
+          <h3>Penyimpanan status</h3>
+          <p>Saya menggunakan EEPROM untuk menyimpan status penguncian manual agar status tetap tersedia setelah perangkat dinyalakan ulang.</p>
+        </div>
+      </div>
     </section>
 
     <section class="section">

@@ -85,6 +85,7 @@
 <meta name="twitter:image:alt" content="Cuplikan atau ilustrasi antarmuka Vehicle Counting dan simbol Sigit Berkarya">
   <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
+  <link rel="stylesheet" href="../project-contributions.css">
 </head>
 <body>
 
@@ -260,12 +261,22 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section project-contribution" id="kontribusi" aria-labelledby="kontribusi-judul">
       <div class="section-head">
-        <p class="kicker">Kontribusi Saya</p>
-        <h2>Peran dalam pengembangan sistem ini</h2>
+        <p class="kicker">Kontribusi saya</p>
+        <h2 id="kontribusi-judul">Integrasi LiDAR dan telemetri kendaraan</h2>
       </div>
-      <p style="color:var(--muted); font-size:15.5px; max-width:70ch; margin:0;">Saya mengintegrasikan sensor LiDAR dengan ESP32-S3 melalui komunikasi RS485, serta membangun jalur pengiriman data lewat 4G LTE agar sistem dapat dipantau dari jarak jauh di kondisi lapangan/outdoor.</p>
+      <p class="project-contribution-summary">Saya mengintegrasikan sensor TF02-Pro dengan ESP32-S3 untuk membaca jarak sebagai dasar deteksi kendaraan.</p>
+      <div class="project-contribution-grid">
+        <div>
+          <h3>Akuisisi sinyal</h3>
+          <p>Saya menangani komunikasi RS485 dan pemrosesan pembacaan jarak untuk mengenali kejadian lintasan kendaraan.</p>
+        </div>
+        <div>
+          <h3>Pemantauan jarak jauh</h3>
+          <p>Saya mengintegrasikan koneksi 4G LTE untuk mengirim data hitungan ke sistem pemantauan.</p>
+        </div>
+      </div>
     </section>
 
     <section class="section">
