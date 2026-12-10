@@ -253,7 +253,7 @@
     <div class="container">
       <div class="section-head center">
         <p class="kicker">Teknologi</p>
-        <h2>Stack yang digunakan</h2>
+        <h2>Stack yang direncanakan</h2>
       </div>
       <div style="max-width:640px;margin:0 auto">
         <div class="tech-row"><span class="label">Frontend</span><span class="items">React, Tailwind CSS, component based architecture</span></div>
@@ -270,13 +270,13 @@
     <div class="container">
       <div class="section-head center">
         <p class="kicker">Keamanan</p>
-        <h2>Identitas tanpa menyimpan data medis di perangkat</h2>
+        <h2>Target keamanan dan tata kelola data</h2><p>Autentikasi, pembatasan akses berbasis peran, HTTPS, dan audit log merupakan persyaratan arsitektur yang masih perlu diverifikasi pada sistem operasional.</p>
       </div>
       <div class="grid-3">
         <div class="card"><h3>UID saja di RFID</h3><p>Gelang hanya berisi UID, tidak ada data medis yang tersimpan di perangkat.</p></div>
         <div class="card"><h3>Autentikasi wajib</h3><p>Setiap akses data memerlukan autentikasi yang sah.</p></div>
         <div class="card"><h3>Role based access</h3><p>Hak akses berbeda untuk setiap peran pengguna.</p></div>
-        <div class="card"><h3>Audit log penuh</h3><p>Seluruh aktivitas akses data tercatat dan bisa diaudit.</p></div>
+        <div class="card"><h3>Pencatatan akses yang direncanakan</h3><p>Seluruh aktivitas akses data tercatat dan bisa diaudit.</p></div>
         <div class="card"><h3>Komunikasi HTTPS</h3><p>Semua komunikasi data terenkripsi.</p></div>
         <div class="card"><h3>Data tersentralisasi</h3><p>Data pasien disimpan di server pusat dengan otorisasi ketat.</p></div>
       </div>
@@ -314,6 +314,10 @@
     </div>
   </section>
 
+  <section class="container section" id="gelang-hilang">
+    <h2>Alur usulan untuk gelang yang hilang</h2>
+    <p>Petugas melaporkan kehilangan, operator berwenang mencabut pemetaan UID lama, lalu mendaftarkan gelang pengganti. Rekam medis tetap berada di layanan pusat. UID berfungsi sebagai pengenal, dengan akses rekam medis dibatasi oleh autentikasi dan otorisasi staf.</p>
+  </section>
 </main>
 
 <footer class="site-footer">

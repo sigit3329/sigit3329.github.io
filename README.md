@@ -1,22 +1,11 @@
-### Hi there!
-### This is Muh. Sigit Nugroho's personal website/portofolio.
-### Access it through [sigitberkarya.com](https://sigitberkarya.com).
-#### Contact Me at:
-* [E-mail](mailto:msigit.n12@gmail.com)
-* [LinkedIn](https://www.linkedin.com/in/muhammadsigitnugroho/)
-* [Instagram](https://www.instagram.com/sigit.berkarya/)
-* [WhastApp](https://wa.me/6285156888959/)
+# Sigit Berkarya
 
-#### Framework used:
-* Bootstrap CSS & JS
-* Jquery
-* Font Awesome
-* Material Design
+Portofolio engineering Muhammad Sigit Nugroho di [sigitberkarya.com](https://sigitberkarya.com/).
 
-#### Hosted on:
-* Github Pages
+## Menjalankan salinan lokal
 
-#### Further Development Plans
-* Use Jekyll to generate sections from a json file of contents
-* Faster load time
-* Overall visual and style re-design
+Jalankan `python -m http.server 8000` dari akar repositori, lalu buka `http://localhost:8000/`. Situs publik memakai HTML, CSS, dan JavaScript dengan direktori berisi `index.html` sebagai rute. GitHub Pages menerbitkan situs untuk domain di `CNAME`.
+
+`theme.js` mengelola preferensi warna. `project-theme.css` dan `project-details.css` menyediakan gaya bersama studi kasus. Utilitas tetap memiliki kode sesuai kebutuhan masing-masing. `roolback/` menyimpan rute lama.
+
+Catatan audit dan peninjauan ada di `.github/portfolio-review/`.
