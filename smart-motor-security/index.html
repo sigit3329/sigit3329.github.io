@@ -83,6 +83,8 @@
 <meta name="twitter:description" content="Proyek embedded systems Muhammad Sigit Nugroho untuk kontrol keamanan kendaraan menggunakan RFID PN532 dan RF 433 MHz.">
 <meta name="twitter:image" content="https://sigitberkarya.com/smart-motor-security/share-preview-reel.jpg">
 <meta name="twitter:image:alt" content="Cuplikan demo prototipe Motor IoT dengan sepeda motor, ponsel, dan logo Sigit Berkarya">
+  <link rel="stylesheet" href="/workflow-demo.css">
+  <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
 
@@ -150,6 +152,33 @@
           </div>
         </div>
         <div class="device-caption">Ilustrasi panel status kunci Smart Motor Security</div>
+      </div>
+    </section>
+  </div>
+  <div class="container">
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Kontrol akses kendaraan</h2>
+        <p>Animasi konsep jalur kontrol dari input akses hingga status kunci.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-symbol="RF" data-detail="Pengendali menerima input dari pembaca RFID PN532 atau remote RF 433 MHz.">Input akses</li>
+              <li data-symbol="CTRL" data-detail="Logika pengendali memeriksa input dan menentukan perubahan status kunci.">Logika penguncian</li>
+              <li data-symbol="EEP" data-detail="Status kunci manual disimpan di EEPROM agar dapat dibaca kembali setelah restart.">Penyimpanan status</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
       </div>
     </section>
   </div>

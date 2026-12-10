@@ -82,6 +82,8 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="/workflow-demo.css">
+  <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
   <header class="project-bar">
@@ -109,6 +111,31 @@
         <img src="smart-kost-demo.jpg" width="1200" height="675" alt="Panel elektronik Smart Kost dengan modul kontrol, kabel, dan lampu indikator" decoding="async">
         <figcaption>Panel kontrol Smart Kost dari video demonstrasi proyek.</figcaption>
       </figure>
+    </section>
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Akses dan otomasi kamar kos</h2>
+        <p>Animasi konsep menjelaskan jalur kontrol lokal dan jarak jauh.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-symbol="IN" data-detail="Sistem menerima input dari kartu RFID, sensor, remote, atau antarmuka Blynk IoT.">Kartu, sensor, dan aplikasi</li>
+              <li data-symbol="CTRL" data-detail="Pengendali memproses permintaan dan meneruskan tindakan ke perangkat yang terkait.">Pengendali lokal</li>
+              <li data-symbol="OUT" data-detail="Perangkat menjalankan aksi, dan pembacaan daya dapat ditampilkan pada LCD.">Kunci, lampu, dan indikator</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
+      </div>
     </section>
 
     <section class="section" id="fitur">

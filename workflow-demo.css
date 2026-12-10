@@ -1,0 +1,88 @@
+.workflow-demo .case-concept { margin: 0; }
+.workflow-demo .concept-stage { position: relative; }
+.workflow-demo .case-flow ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.workflow-demo .case-flow li {
+  position: relative;
+  min-width: 0;
+  padding: 12px;
+  color: var(--project-text);
+  background: var(--project-surface);
+  border: 1px solid var(--project-border);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  transition: border-color .28s ease, background-color .28s ease;
+}
+.workflow-demo .case-flow li::before {
+  content: attr(data-symbol);
+  display: block;
+  width: fit-content;
+  padding: 4px 7px;
+  margin-bottom: 8px;
+  border: 1px solid var(--project-border);
+  border-radius: 4px;
+  color: var(--project-accent);
+  font: 700 .78rem/1.25 ui-monospace, monospace;
+}
+.workflow-demo .case-flow li[aria-current="step"] {
+  border-color: var(--project-accent);
+  background: var(--project-soft);
+  box-shadow: inset 0 0 0 1px var(--project-accent);
+}
+.workflow-demo .concept-trigger {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.workflow-demo .concept-trigger:focus-visible,
+.workflow-demo .concept-toggle:focus-visible {
+  outline: 3px solid var(--project-accent);
+  outline-offset: 3px;
+}
+.workflow-demo figcaption {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--project-muted);
+  font-size: .9rem;
+}
+.workflow-demo .concept-toggle {
+  min-height: 44px;
+  padding: 8px 14px;
+  color: var(--project-accent);
+  background: var(--project-surface);
+  border: 1px solid var(--project-border);
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.workflow-demo .concept-status {
+  color: var(--project-text);
+  min-block-size: 3.25em;
+  margin: 8px 0 0;
+}
+.workflow-demo :is(.concept-trigger, .concept-toggle, .concept-status)[hidden] { display: none; }
+
+@media (max-width: 520px) {
+  .workflow-demo .case-flow ol { grid-template-columns: 1fr; gap: 8px; }
+  .workflow-demo .case-flow li { display: flex; align-items: center; gap: 10px; }
+  .workflow-demo .case-flow li::before { flex: 0 0 auto; margin-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workflow-demo .case-flow li { transition: none; }
+}

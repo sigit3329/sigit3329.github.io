@@ -82,6 +82,8 @@
 <meta name="twitter:description" content="Studi kasus Muhammad Sigit Nugroho tentang controller smart locker hingga 24 channel, integrasi RS485 dan MQTT, serta uji baca status melalui dashboard.">
 <meta name="twitter:image" content="https://sigitberkarya.com/smart-locker-controller/share-preview.jpg">
 <meta name="twitter:image:alt" content="Cuplikan atau ilustrasi antarmuka Controller Smart Locker dan simbol Sigit Berkarya">
+  <link rel="stylesheet" href="/workflow-demo.css">
+  <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
   <header class="project-bar">
@@ -107,6 +109,31 @@
         <img src="../smart-locker/smart-locker-arsip.jpg" width="1280" height="960" alt="Kabinet Smart Locker dari dokumentasi proyek" decoding="async">
         <figcaption>Foto dokumentasi Smart Locker. Pembacaan status diuji melalui board integrasi.</figcaption>
       </figure>
+    </section>
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Uji komunikasi dari dashboard ke board</h2>
+        <p>Animasi mengikuti uji baca status yang didokumentasikan pada board integrasi.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-symbol="UI" data-detail="Operator mengirim permintaan baca status dari dashboard.">Permintaan dari dashboard</li>
+              <li data-symbol="RS485" data-detail="Gateway menerima pesan jaringan lalu meneruskan permintaan ke board melalui RS485.">Gateway dan board</li>
+              <li data-symbol="ACK" data-detail="Board mengirim balasan melalui gateway kembali ke dashboard operator.">Balasan status</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
+      </div>
     </section>
 
     <section class="section" id="arsitektur">
