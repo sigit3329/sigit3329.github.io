@@ -7,7 +7,8 @@
 .project-case[data-project="spectrum"] { --project-hue: 259; }
 .project-case[data-project="homelab"] { --project-hue: 193; }
 .project-case[data-project="hazards"] { --project-hue: 15; }
-.project-case[data-project="agents"] { --project-hue: 268; }.project-case {
+.project-case[data-project="agents"] { --project-hue: 268; }
+.project-case {
   --blue-700: var(--project-accent);
   --blue-600: var(--project-action);
 }
@@ -35,4 +36,19 @@
   border: 1px solid var(--project-border);
   border-inline-start: 3px solid var(--project-accent);
   border-radius: 6px;
+}
+
+.project-case .case-visuals { display: grid; gap: 14px; min-width: 0; }
+.project-case .case-concept { margin: 0; min-width: 0; }
+.project-case .case-concept img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--project-border);
+  border-radius: 10px;
+}
+.project-case .case-concept figcaption {
+  margin-top: 5px;
+  color: var(--project-muted);
+  font-size: .82rem;
 }
