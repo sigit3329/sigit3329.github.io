@@ -10,7 +10,8 @@
   <script src="/theme.js?v=2"></script>
   <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
-  <link rel="stylesheet" href="/case-study.css?v=2">
+  <link rel="stylesheet" href="/case-study.css?v=3">
+  <script src="/case-concept.js?v=1" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/esp32-dht11-servo-iot/">
   <meta property="og:title" content="Pemantauan Lingkungan &amp; Servo ESP32 | Sigit Berkarya">
@@ -51,15 +52,23 @@
         </div>
         <div class="case-visuals">
           <figure class="case-concept">
-            <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Sensor DHT11, dashboard lokal, dan servo pada rancangan demonstrator ESP32." decoding="async">
-            <figcaption>Ilustrasi konsep</figcaption>
+            <div class="concept-stage">
+              <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Sensor DHT11, dashboard lokal, dan servo pada rancangan demonstrator ESP32." decoding="async">
+              <span class="concept-highlight" aria-hidden="true"></span>
+              <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+            </div>
+            <figcaption>
+              Ilustrasi konsep
+              <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+            </figcaption>
+            <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
           </figure>
           <figure class="case-flow">
             <figcaption>Ringkasan rancangan dan integrasi</figcaption>
             <ol>
-              <li>DHT11 dan ESP32</li>
-              <li>Dashboard lokal dan servo</li>
-              <li>Telemetri ThingSpeak</li>
+              <li data-detail="ESP32 mengambil pembacaan suhu dan kelembapan dari DHT11.">Sensor DHT11</li>
+              <li data-detail="Dashboard menampilkan pembacaan. Pengguna dapat mengirim perintah sudut melalui slider.">Dashboard lokal</li>
+              <li data-detail="ESP32 menggerakkan servo ke sudut yang dipilih. Telemetri ThingSpeak memakai jalur tersendiri.">Servo</li>
             </ol>
           </figure>
         </div>

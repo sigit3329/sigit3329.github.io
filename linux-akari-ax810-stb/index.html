@@ -10,7 +10,8 @@
   <script src="/theme.js?v=2"></script>
   <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
-  <link rel="stylesheet" href="/case-study.css?v=2">
+  <link rel="stylesheet" href="/case-study.css?v=3">
+  <script src="/case-concept.js?v=1" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/linux-akari-ax810-stb/">
   <meta property="og:title" content="Linux pada Akari AX810 | Sigit Berkarya">
@@ -51,15 +52,23 @@
         </div>
         <div class="case-visuals">
           <figure class="case-concept">
-            <img src="ilustrasi-konsep.webp" width="960" height="424" alt="MicroSD digunakan untuk memulai Debian pada Akari AX810 hingga terminal login." decoding="async">
-            <figcaption>Ilustrasi konsep</figcaption>
+            <div class="concept-stage">
+              <img src="ilustrasi-konsep.webp" width="960" height="424" alt="MicroSD digunakan untuk memulai Debian pada Akari AX810 hingga terminal login." decoding="async">
+              <span class="concept-highlight" aria-hidden="true"></span>
+              <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+            </div>
+            <figcaption>
+              Ilustrasi konsep
+              <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+            </figcaption>
+            <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
           </figure>
           <figure class="case-flow">
             <figcaption>Alur boot dalam catatan proyek</figcaption>
             <ol>
-              <li>Media microSD</li>
-              <li>Boot Debian</li>
-              <li>Login lokal</li>
+              <li data-detail="Media microSD berisi sistem Debian yang digunakan sebagai sumber boot.">microSD</li>
+              <li data-detail="Perangkat memuat sistem dari microSD.">Akari AX810</li>
+              <li data-detail="Lingkungan Debian mencapai layar login lokal sesuai catatan pengujian.">Terminal</li>
             </ol>
           </figure>
         </div>

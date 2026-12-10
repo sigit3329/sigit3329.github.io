@@ -10,7 +10,8 @@
   <script src="/theme.js?v=2"></script>
   <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
-  <link rel="stylesheet" href="/case-study.css?v=2">
+  <link rel="stylesheet" href="/case-study.css?v=3">
+  <script src="/case-concept.js?v=1" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/portable-esp32-cam-camera/">
   <meta property="og:title" content="Kamera Portabel ESP32-CAM | Sigit Berkarya">
@@ -51,15 +52,23 @@
         </div>
         <div class="case-visuals">
           <figure class="case-concept">
-            <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Kamera ESP32-CAM dengan input fisik dan penyimpanan foto microSD." decoding="async">
-            <figcaption>Ilustrasi konsep</figcaption>
+            <div class="concept-stage">
+              <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Kamera ESP32-CAM dengan input fisik dan penyimpanan foto microSD." decoding="async">
+              <span class="concept-highlight" aria-hidden="true"></span>
+              <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+            </div>
+            <figcaption>
+              Ilustrasi konsep
+              <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+            </figcaption>
+            <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
           </figure>
           <figure class="case-flow">
             <figcaption>Ringkasan rancangan dan integrasi</figcaption>
             <ol>
-              <li>Tombol dan sensor sentuh</li>
-              <li>Nano LGT8F328P</li>
-              <li>Kamera, microSD, dan galeri</li>
+              <li data-detail="Tekan tombol rana atau gunakan sensor sentuh untuk memilih tindakan.">Tombol dan sensor sentuh</li>
+              <li data-detail="Nano LGT8F328P meneruskan peristiwa input lewat UART. ESP32-CAM mengambil foto saat menerima perintah rana.">ESP32-CAM</li>
+              <li data-detail="Foto disimpan ke microSD dan ditampilkan melalui galeri lokal.">microSD</li>
             </ol>
           </figure>
         </div>

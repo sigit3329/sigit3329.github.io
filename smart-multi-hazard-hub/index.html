@@ -10,7 +10,8 @@
   <script src="/theme.js?v=2"></script>
   <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
-  <link rel="stylesheet" href="/case-study.css?v=2">
+  <link rel="stylesheet" href="/case-study.css?v=3">
+  <script src="/case-concept.js?v=1" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/smart-multi-hazard-hub/">
   <meta property="og:title" content="Smart Multi-Hazard Hub | Sigit Berkarya">
@@ -51,15 +52,23 @@
         </div>
         <div class="case-visuals">
           <figure class="case-concept">
-            <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Gambaran antarmuka laporan manual, peta wilayah, dan visualisasi laporan." decoding="async">
-            <figcaption>Ilustrasi konsep</figcaption>
+            <div class="concept-stage">
+              <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Gambaran antarmuka laporan manual, peta wilayah, dan visualisasi laporan." decoding="async">
+              <span class="concept-highlight" aria-hidden="true"></span>
+              <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+            </div>
+            <figcaption>
+              Ilustrasi konsep
+              <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+            </figcaption>
+            <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
           </figure>
           <figure class="case-flow">
             <figcaption>Ringkasan rancangan dan integrasi</figcaption>
             <ol>
-              <li>Input laporan manual</li>
-              <li>Pencatatan data</li>
-              <li>Visualisasi di dashboard</li>
+              <li data-detail="Pengguna memasukkan laporan peristiwa secara manual.">Formulir laporan</li>
+              <li data-detail="Lokasi dalam laporan memberi konteks wilayah Jawa Tengah untuk membaca data.">Peta wilayah</li>
+              <li data-detail="Informasi yang tercatat ditampilkan dalam ringkasan dan visualisasi dashboard.">Dashboard</li>
             </ol>
           </figure>
         </div>
