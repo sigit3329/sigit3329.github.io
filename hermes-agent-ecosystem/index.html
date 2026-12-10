@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id" class="project-page" data-project="system" data-theme="light">
+<html lang="id" class="project-page project-case" data-project="agents" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,8 +8,9 @@
   <link rel="canonical" href="https://sigitberkarya.com/hermes-agent-ecosystem/">
   <link rel="icon" href="/brand-symbol.svg" type="image/svg+xml">
   <script src="/theme.js?v=2"></script>
-  <link rel="stylesheet" href="../smart-locker/locker.css?v=5">
+  <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
+  <link rel="stylesheet" href="/case-study.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/hermes-agent-ecosystem/">
   <meta property="og:title" content="Hermes Agent Ecosystem | Sigit Berkarya">
@@ -19,17 +20,61 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Hermes Agent Ecosystem", "description": "Catatan pengembangan lingkungan agen AI yang dijalankan sendiri untuk eksperimen otomasi kerja.", "url": "https://sigitberkarya.com/hermes-agent-ecosystem/", "inLanguage": "id", "author": {"@type": "Person", "@id": "https://sigitberkarya.com/#person", "name": "Muhammad Sigit Nugroho"}}</script>
 </head>
 <body>
-  <header class="project-bar"><div class="project-bar-inner">
-    <div class="project-identity"><strong>Sigit Berkarya</strong></div>
-    <nav class="project-nav" aria-label="Navigasi proyek"><a href="/#engineering">Proyek</a><button class="project-theme theme-icon" id="themeToggle" type="button" aria-label="Ganti mode warna" title="Ganti mode warna"></button></nav>
-  </div></header>
-  <main class="wrap">
-    <section class="case-intro project-overview"><div>
-      <p class="context">Research & Development</p><h1>Hermes Agent Ecosystem</h1><p class="lead">Catatan pengembangan lingkungan agen AI yang dijalankan sendiri untuk eksperimen otomasi kerja.</p>
-    </div></section>
-    <section class="section"><h2>Lingkup teknis</h2><p class="section-copy">Lingkungan yang dideskripsikan menggunakan Hermes Agent pada server ZimaOS. Rancangan multi-profil mengelompokkan pekerjaan seperti riset, dokumentasi, dan pemeliharaan situs.</p></section>
-    <section class="section"><h2>Validasi dan pengembangan</h2><p class="section-copy">Status integrasi pesan, perutean model, penyimpanan konteks, serta batas izin akses repositori memerlukan verifikasi.</p></section>
+  <header class="project-bar">
+    <div class="project-bar-inner">
+      <div class="project-identity"><span class="project-monogram" aria-hidden="true">HA</span><strong>Hermes Agent Ecosystem</strong></div>
+      <nav class="project-nav" aria-label="Navigasi proyek">
+        <a href="/#engineering">Portofolio</a>
+        <button class="project-theme theme-icon" id="themeToggle" type="button" aria-label="Ganti mode warna" title="Ganti mode warna"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero project-overview" aria-labelledby="judul">
+        <div class="hero-copy">
+          <p class="eyebrow">Research & Development</p>
+          <h1 id="judul">Hermes Agent Ecosystem</h1>
+          <p class="lead">Catatan pengembangan lingkungan agen AI yang dijalankan sendiri untuk eksperimen otomasi kerja.</p>
+          <div class="hero-tags" aria-label="Teknologi"><span class="tag">Hermes Agent</span><span class="tag">ZimaOS</span><span class="tag">Self-hosting</span></div>
+          <div class="hero-cta-row">
+            <a class="btn primary" href="#arsitektur">Lihat lingkup teknis</a>
+            <a class="btn" href="#validasi">Lihat validasi</a>
+          </div>
+        </div>
+        <figure class="case-flow">
+          <figcaption>Ringkasan rancangan dan integrasi</figcaption>
+          <ol>
+            <li>Server ZimaOS</li>
+            <li>Lingkungan Hermes Agent</li>
+            <li>Profil kerja</li>
+          </ol>
+        </figure>
+      </section>
+    </div>
+    <div class="container">
+      <section class="section" id="arsitektur">
+        <div class="section-head">
+          <p class="kicker">Arsitektur</p>
+          <h2>Lingkup teknis</h2>
+          <p>Lingkungan yang dideskripsikan menggunakan Hermes Agent pada server ZimaOS. Rancangan multi-profil mengelompokkan pekerjaan seperti riset, dokumentasi, dan pemeliharaan situs.</p>
+        </div>
+      </section>
+      <section class="section" id="validasi">
+        <div class="section-head">
+          <p class="kicker">Status dan pengembangan</p>
+          <h2>Validasi proyek</h2>
+          <p>Status integrasi pesan, perutean model, penyimpanan konteks, serta batas izin akses repositori memerlukan verifikasi.</p>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="wrap footer"><a href="/#engineering">Kembali ke proyek</a><a href="/#contact">Diskusikan proyek</a></footer>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Muhammad Sigit Nugroho · <a href="/#engineering">Kembali ke proyek</a> · <a href="/#contact">Diskusikan proyek</a></p>
+    </div>
+  </footer>
 </body>
 </html>

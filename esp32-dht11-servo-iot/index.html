@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id" class="project-page" data-project="system" data-theme="light">
+<html lang="id" class="project-page project-case" data-project="environment" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,8 +8,9 @@
   <link rel="canonical" href="https://sigitberkarya.com/esp32-dht11-servo-iot/">
   <link rel="icon" href="/brand-symbol.svg" type="image/svg+xml">
   <script src="/theme.js?v=2"></script>
-  <link rel="stylesheet" href="../smart-locker/locker.css?v=5">
+  <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
+  <link rel="stylesheet" href="/case-study.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/esp32-dht11-servo-iot/">
   <meta property="og:title" content="Pemantauan Lingkungan &amp; Servo ESP32 | Sigit Berkarya">
@@ -19,17 +20,61 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Pemantauan Lingkungan & Servo ESP32", "description": "Demonstrator edukasi dengan DHT11, dashboard lokal, kendali servo, dan telemetri ThingSpeak.", "url": "https://sigitberkarya.com/esp32-dht11-servo-iot/", "inLanguage": "id", "author": {"@type": "Person", "@id": "https://sigitberkarya.com/#person", "name": "Muhammad Sigit Nugroho"}}</script>
 </head>
 <body>
-  <header class="project-bar"><div class="project-bar-inner">
-    <div class="project-identity"><strong>Sigit Berkarya</strong></div>
-    <nav class="project-nav" aria-label="Navigasi proyek"><a href="/#engineering">Proyek</a><button class="project-theme theme-icon" id="themeToggle" type="button" aria-label="Ganti mode warna" title="Ganti mode warna"></button></nav>
-  </div></header>
-  <main class="wrap">
-    <section class="case-intro project-overview"><div>
-      <p class="context">Prototype</p><h1>Pemantauan Lingkungan &amp; Servo ESP32</h1><p class="lead">Demonstrator edukasi dengan DHT11, dashboard lokal, kendali servo, dan telemetri ThingSpeak.</p>
-    </div></section>
-    <section class="section"><h2>Lingkup teknis</h2><p class="section-copy">Pembacaan suhu dan kelembapan dikirim ke dashboard lokal. Slider mengatur servo melalui ESP32, dan kontrol tengah mengembalikannya ke 90°. ThingSpeak dirancang menerima telemetri untuk penyimpanan dan visualisasi.</p></section>
-    <section class="section"><h2>Validasi dan pengembangan</h2><p class="section-copy">Hubungan dashboard lokal, koneksi jaringan, dan interval unggah perlu diperiksa pada firmware yang dipakai dalam demonstrasi.</p></section>
+  <header class="project-bar">
+    <div class="project-bar-inner">
+      <div class="project-identity"><span class="project-monogram" aria-hidden="true">ES</span><strong>Pemantauan Lingkungan &amp; Servo ESP32</strong></div>
+      <nav class="project-nav" aria-label="Navigasi proyek">
+        <a href="/#engineering">Portofolio</a>
+        <button class="project-theme theme-icon" id="themeToggle" type="button" aria-label="Ganti mode warna" title="Ganti mode warna"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero project-overview" aria-labelledby="judul">
+        <div class="hero-copy">
+          <p class="eyebrow">Prototype</p>
+          <h1 id="judul">Pemantauan Lingkungan &amp; Servo ESP32</h1>
+          <p class="lead">Demonstrator edukasi dengan DHT11, dashboard lokal, kendali servo, dan telemetri ThingSpeak.</p>
+          <div class="hero-tags" aria-label="Teknologi"><span class="tag">ESP32</span><span class="tag">DHT11</span><span class="tag">ThingSpeak</span></div>
+          <div class="hero-cta-row">
+            <a class="btn primary" href="#arsitektur">Lihat lingkup teknis</a>
+            <a class="btn" href="#validasi">Lihat validasi</a>
+          </div>
+        </div>
+        <figure class="case-flow">
+          <figcaption>Ringkasan rancangan dan integrasi</figcaption>
+          <ol>
+            <li>DHT11 dan ESP32</li>
+            <li>Dashboard lokal dan servo</li>
+            <li>Telemetri ThingSpeak</li>
+          </ol>
+        </figure>
+      </section>
+    </div>
+    <div class="container">
+      <section class="section" id="arsitektur">
+        <div class="section-head">
+          <p class="kicker">Arsitektur</p>
+          <h2>Lingkup teknis</h2>
+          <p>Pembacaan suhu dan kelembapan dikirim ke dashboard lokal. Slider mengatur servo melalui ESP32, dan kontrol tengah mengembalikannya ke 90°. ThingSpeak dirancang menerima telemetri untuk penyimpanan dan visualisasi.</p>
+        </div>
+      </section>
+      <section class="section" id="validasi">
+        <div class="section-head">
+          <p class="kicker">Status dan pengembangan</p>
+          <h2>Validasi proyek</h2>
+          <p>Hubungan dashboard lokal, koneksi jaringan, dan interval unggah perlu diperiksa pada firmware yang dipakai dalam demonstrasi.</p>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="wrap footer"><a href="/#engineering">Kembali ke proyek</a><a href="/#contact">Diskusikan proyek</a></footer>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Muhammad Sigit Nugroho · <a href="/#engineering">Kembali ke proyek</a> · <a href="/#contact">Diskusikan proyek</a></p>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,38 @@
+.project-case[data-project="camera"] { --project-hue: 212; }
+.project-case[data-project="access"] { --project-hue: 23; }
+.project-case[data-project="environment"] { --project-hue: 167; }
+.project-case[data-project="education-lab"] { --project-hue: 37; }
+.project-case[data-project="bench"] { --project-hue: 222; }
+.project-case[data-project="obstacle"] { --project-hue: 196; }
+.project-case[data-project="spectrum"] { --project-hue: 259; }
+.project-case[data-project="homelab"] { --project-hue: 193; }
+.project-case[data-project="hazards"] { --project-hue: 15; }
+.project-case[data-project="agents"] { --project-hue: 268; }.project-case {
+  --blue-700: var(--project-accent);
+  --blue-600: var(--project-action);
+}
+.project-case[data-theme="dark"] {
+  --project-bg: #14171b;
+  --project-surface: #1d2127;
+  --project-border: #39434d;
+}
+.project-case .project-identity strong { overflow-wrap: anywhere; }
+.project-case .project-identity { min-width: 0; }
+.project-case .project-overview h1 { overflow-wrap: anywhere; }
+.project-case .case-flow {
+  margin: 0;
+  min-width: 0;
+  padding: clamp(18px, 4vw, 30px);
+  border: 1px solid var(--project-border);
+  border-radius: 10px;
+  color: var(--project-text);
+  background: var(--project-surface);
+}
+.project-case .case-flow figcaption { margin-bottom: 14px; font-weight: 700; color: var(--project-accent); }
+.project-case .case-flow ol { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.project-case .case-flow li {
+  padding: 10px 12px;
+  border: 1px solid var(--project-border);
+  border-inline-start: 3px solid var(--project-accent);
+  border-radius: 6px;
+}

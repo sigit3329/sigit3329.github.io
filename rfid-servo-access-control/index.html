@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id" class="project-page" data-project="system" data-theme="light">
+<html lang="id" class="project-page project-case" data-project="access" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,8 +8,9 @@
   <link rel="canonical" href="https://sigitberkarya.com/rfid-servo-access-control/">
   <link rel="icon" href="/brand-symbol.svg" type="image/svg+xml">
   <script src="/theme.js?v=2"></script>
-  <link rel="stylesheet" href="../smart-locker/locker.css?v=5">
+  <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
+  <link rel="stylesheet" href="/case-study.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/rfid-servo-access-control/">
   <meta property="og:title" content="Kontrol Akses RFID &amp; Servo | Sigit Berkarya">
@@ -19,17 +20,61 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Kontrol Akses RFID & Servo", "description": "Demonstrator edukasi ESP32 untuk membaca UID, memeriksa otorisasi, dan menggerakkan servo.", "url": "https://sigitberkarya.com/rfid-servo-access-control/", "inLanguage": "id", "author": {"@type": "Person", "@id": "https://sigitberkarya.com/#person", "name": "Muhammad Sigit Nugroho"}}</script>
 </head>
 <body>
-  <header class="project-bar"><div class="project-bar-inner">
-    <div class="project-identity"><strong>Sigit Berkarya</strong></div>
-    <nav class="project-nav" aria-label="Navigasi proyek"><a href="/#engineering">Proyek</a><button class="project-theme theme-icon" id="themeToggle" type="button" aria-label="Ganti mode warna" title="Ganti mode warna"></button></nav>
-  </div></header>
-  <main class="wrap">
-    <section class="case-intro project-overview"><div>
-      <p class="context">Concept / Design Stage</p><h1>Kontrol Akses RFID &amp; Servo</h1><p class="lead">Demonstrator edukasi ESP32 untuk membaca UID, memeriksa otorisasi, dan menggerakkan servo.</p>
-    </div></section>
-    <section class="section"><h2>Lingkup teknis</h2><p class="section-copy">RC522 berkomunikasi dengan ESP32 melalui SPI. Rancangan membedakan mode baca UID dan mode kontrol akses. Kartu terdaftar memicu gerak servo, sedangkan kartu lain memicu buzzer.</p></section>
-    <section class="section"><h2>Validasi dan pengembangan</h2><p class="section-copy">Pemetaan jalur aktual, prototipe PCB, dan pengembangan absensi membutuhkan verifikasi terpisah.</p></section>
+  <header class="project-bar">
+    <div class="project-bar-inner">
+      <div class="project-identity"><span class="project-monogram" aria-hidden="true">RF</span><strong>Kontrol Akses RFID &amp; Servo</strong></div>
+      <nav class="project-nav" aria-label="Navigasi proyek">
+        <a href="/#engineering">Portofolio</a>
+        <button class="project-theme theme-icon" id="themeToggle" type="button" aria-label="Ganti mode warna" title="Ganti mode warna"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero project-overview" aria-labelledby="judul">
+        <div class="hero-copy">
+          <p class="eyebrow">Concept / Design Stage</p>
+          <h1 id="judul">Kontrol Akses RFID &amp; Servo</h1>
+          <p class="lead">Demonstrator edukasi ESP32 untuk membaca UID, memeriksa otorisasi, dan menggerakkan servo.</p>
+          <div class="hero-tags" aria-label="Teknologi"><span class="tag">ESP32</span><span class="tag">RC522</span><span class="tag">SPI</span><span class="tag">Servo</span></div>
+          <div class="hero-cta-row">
+            <a class="btn primary" href="#arsitektur">Lihat lingkup teknis</a>
+            <a class="btn" href="#validasi">Lihat validasi</a>
+          </div>
+        </div>
+        <figure class="case-flow">
+          <figcaption>Ringkasan rancangan dan integrasi</figcaption>
+          <ol>
+            <li>Kartu RFID</li>
+            <li>Pemeriksaan UID</li>
+            <li>Servo atau buzzer</li>
+          </ol>
+        </figure>
+      </section>
+    </div>
+    <div class="container">
+      <section class="section" id="arsitektur">
+        <div class="section-head">
+          <p class="kicker">Arsitektur</p>
+          <h2>Lingkup teknis</h2>
+          <p>RC522 berkomunikasi dengan ESP32 melalui SPI. Rancangan membedakan mode baca UID dan mode kontrol akses. Kartu terdaftar memicu gerak servo, sedangkan kartu lain memicu buzzer.</p>
+        </div>
+      </section>
+      <section class="section" id="validasi">
+        <div class="section-head">
+          <p class="kicker">Status dan pengembangan</p>
+          <h2>Validasi proyek</h2>
+          <p>Pemetaan jalur aktual, prototipe PCB, dan pengembangan absensi membutuhkan verifikasi terpisah.</p>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="wrap footer"><a href="/#engineering">Kembali ke proyek</a><a href="/#contact">Diskusikan proyek</a></footer>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Muhammad Sigit Nugroho · <a href="/#engineering">Kembali ke proyek</a> · <a href="/#contact">Diskusikan proyek</a></p>
+    </div>
+  </footer>
 </body>
 </html>
