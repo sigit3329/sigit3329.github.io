@@ -84,7 +84,7 @@
 <meta name="twitter:description" content="Perakitan elektrikal, perkabelan daya dan audio, serta desain mounting 3D Smart BEVISAT oleh Muhammad Sigit Nugroho.">
 <meta name="twitter:image" content="https://sigitberkarya.com/bevisat/share-preview.jpg">
 <meta name="twitter:image:alt" content="Foto dokumentasi Smart BEVISAT dan simbol Sigit Berkarya">
-  <link rel="stylesheet" href="/workflow-demo.css">
+  <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
@@ -106,31 +106,7 @@
       </div>
       <figure class="project-photo"><img src="bevisat-box.jpg" width="1280" height="720" decoding="async" alt="Box perangkat Smart BEVISAT dengan panel konektor"><figcaption>Foto perangkat dari arsip kerja. Latar belakang proyek tersedia di <a href="https://amikom.ac.id/mengenal-peraih-pendanaan-kemdiktisaintek-2026-inovasi-sistem-cerdas-keselamatan-pantai/">publikasi resmi Universitas AMIKOM Yogyakarta</a>.</figcaption></figure>
     </section>
-    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
-      <div class="section-head">
-        <h2 id="workflow-title">Distribusi daya dan jalur audio</h2>
-        <p>Animasi mengikuti jalur perakitan yang didokumentasikan, dari suplai AC sampai komputer dan speaker.</p>
-      </div>
-      <div class="case-visuals">
-        <figure class="case-concept">
-          <div class="concept-stage">
-            <div class="case-flow">
-              <ol>
-              <li data-symbol="AC" data-detail="Adaptor mengubah suplai AC menjadi daya DC untuk rangkaian internal.">Masukan AC dan adaptor</li>
-              <li data-symbol="DC" data-detail="Daya bercabang ke konverter step-down untuk jalur Jetson dan ke amplifier untuk jalur audio.">Dua cabang daya</li>
-              <li data-symbol="OUT" data-detail="Jetson menerima catu daya melalui jalurnya sendiri. Amplifier menyalurkan sinyal audio ke speaker.">Jetson dan speaker</li>
-              </ol>
-            </div>
-            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
-          </div>
-          <figcaption>
-            Ilustrasi cara kerja
-            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
-          </figcaption>
-          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
-        </figure>
-      </div>
-    </section>
+
 
     <section class="section" id="pekerjaan" aria-labelledby="alur-daya">
       <h2 id="alur-daya">Integrasi daya dan audio</h2>
@@ -145,6 +121,32 @@
           <dd>Masukan AC → adaptor daya → amplifier → speaker</dd>
         </div>
       </dl>
+    </section>
+
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Cara Kerja</h2>
+        <p>Animasi mengikuti jalur perakitan yang didokumentasikan, dari suplai AC sampai komputer dan speaker.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-detail="Adaptor mengubah suplai AC menjadi daya DC untuk rangkaian internal.">Masukan AC dan adaptor</li>
+              <li data-detail="Daya bercabang ke konverter step-down untuk jalur Jetson dan ke amplifier untuk jalur audio.">Dua cabang daya</li>
+              <li data-detail="Jetson menerima catu daya melalui jalurnya sendiri. Amplifier menyalurkan sinyal audio ke speaker.">Jetson dan speaker</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
+      </div>
     </section>
 
     <section class="section">

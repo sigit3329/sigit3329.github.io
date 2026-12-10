@@ -83,7 +83,7 @@
 <meta name="twitter:description" content="Penghitung kendaraan berbasis LiDAR TF02-Pro, ESP32-S3, RS485, dan 4G LTE untuk pemantauan lapangan oleh Muhammad Sigit Nugroho.">
 <meta name="twitter:image" content="https://sigitberkarya.com/vehicle-counting/share-preview.jpg">
 <meta name="twitter:image:alt" content="Cuplikan atau ilustrasi antarmuka Vehicle Counting dan simbol Sigit Berkarya">
-  <link rel="stylesheet" href="/workflow-demo.css">
+  <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
@@ -147,33 +147,6 @@
           </div>
         </div>
         <div class="device-caption">Ilustrasi panel unit lapangan Vehicle Counting</div>
-      </div>
-    </section>
-  </div>
-  <div class="container">
-    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
-      <div class="section-head">
-        <h2 id="workflow-title">Deteksi kendaraan dan pengiriman data</h2>
-        <p>Ilustrasi alur sensor, pemrosesan, dan pengiriman tanpa angka hitung simulasi.</p>
-      </div>
-      <div class="case-visuals">
-        <figure class="case-concept">
-          <div class="concept-stage">
-            <div class="case-flow">
-              <ol>
-              <li data-symbol="LiDAR" data-detail="TF02-Pro membaca perubahan jarak saat kendaraan melintas di area pengukuran.">Deteksi kendaraan</li>
-              <li data-symbol="MCU" data-detail="ESP32-S3 memproses pembacaan sensor dan menyiapkan data hitung. RS485 digunakan pada jalur komunikasi berkabel.">Pemrosesan pembacaan</li>
-              <li data-symbol="LTE" data-detail="Koneksi 4G LTE meneruskan data hitung ke sistem pemantauan.">Pemantauan jarak jauh</li>
-              </ol>
-            </div>
-            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
-          </div>
-          <figcaption>
-            Ilustrasi cara kerja
-            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
-          </figcaption>
-          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
-        </figure>
       </div>
     </section>
   </div>
@@ -241,6 +214,32 @@
           <h3>Outdoor / Field Sensing</h3>
           <p>Dirancang untuk beroperasi pada kondisi lapangan yang lebih menantang.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Cara Kerja</h2>
+        <p>Ilustrasi alur sensor, pemrosesan, dan pengiriman tanpa angka hitung simulasi.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-detail="TF02-Pro membaca perubahan jarak saat kendaraan melintas di area pengukuran.">Deteksi kendaraan</li>
+              <li data-detail="ESP32-S3 memproses pembacaan sensor dan menyiapkan data hitung. RS485 digunakan pada jalur komunikasi berkabel.">Pemrosesan pembacaan</li>
+              <li data-detail="Koneksi 4G LTE meneruskan data hitung ke sistem pemantauan.">Pemantauan jarak jauh</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
       </div>
     </section>
 

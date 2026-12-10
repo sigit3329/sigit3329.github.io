@@ -1,4 +1,10 @@
-.workflow-demo .case-concept { margin: 0; }
+.workflow-demo .case-concept {
+  margin: 0;
+  padding: clamp(12px, 3vw, 22px);
+  background: var(--project-surface);
+  border: 1px solid var(--project-border);
+  border-radius: 10px;
+}
 .workflow-demo .concept-stage { position: relative; }
 .workflow-demo .case-flow ol {
   display: grid;
@@ -7,9 +13,11 @@
   margin: 0;
   padding: 0;
   list-style: none;
+  counter-reset: workflow-step;
 }
 .workflow-demo .case-flow li {
   position: relative;
+  counter-increment: workflow-step;
   min-width: 0;
   padding: 12px;
   color: var(--project-text);
@@ -20,7 +28,7 @@
   transition: border-color .28s ease, background-color .28s ease;
 }
 .workflow-demo .case-flow li::before {
-  content: attr(data-symbol);
+  content: "0" counter(workflow-step);
   display: block;
   width: fit-content;
   padding: 4px 7px;
@@ -35,6 +43,32 @@
   background: var(--project-soft);
   box-shadow: inset 0 0 0 1px var(--project-accent);
 }
+.workflow-demo .workflow-artwork {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto 14px;
+}
+.workflow-demo .workflow-artwork img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--project-border);
+  border-radius: 8px;
+}
+.workflow-demo .concept-highlight {
+  position: absolute;
+  inset-block: 17%;
+  inset-inline-start: 5%;
+  width: 25%;
+  border: 2px solid #f5f9ff;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .48s ease, opacity .24s ease;
+}
+.workflow-demo .concept-stage[data-step] .concept-highlight { opacity: 1; }
+.workflow-demo .concept-stage[data-step="1"] .concept-highlight { transform: translateX(130%); }
+.workflow-demo .concept-stage[data-step="2"] .concept-highlight { transform: translateX(260%); }
 .workflow-demo .concept-trigger {
   position: absolute;
   inset: 0;
@@ -84,5 +118,5 @@
   .workflow-demo .case-flow li::before { flex: 0 0 auto; margin-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .workflow-demo .case-flow li { transition: none; }
+  .workflow-demo :is(.case-flow li, .concept-highlight) { transition: none; }
 }

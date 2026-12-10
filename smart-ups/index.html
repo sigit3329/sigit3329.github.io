@@ -83,7 +83,7 @@
 <meta name="twitter:description" content="Proyek Smart UPS oleh Muhammad Sigit Nugroho. Integrasi BMS dan pemantauan voltase, arus, konsumsi energi, serta status baterai dari jarak jauh.">
 <meta name="twitter:image" content="https://sigitberkarya.com/smart-ups/share-preview-reel.jpg">
 <meta name="twitter:image:alt" content="Cuplikan Smart UPS dengan perangkat dan ponsel saat pengujian, bersama logo Sigit Berkarya">
-  <link rel="stylesheet" href="/workflow-demo.css">
+  <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
@@ -161,33 +161,6 @@
       </div>
     </section>
   </div>
-  <div class="container">
-    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
-      <div class="section-head">
-        <h2 id="workflow-title">Pemantauan daya dan baterai</h2>
-        <p>Animasi konsep dari alat ukur dan BMS sampai aplikasi pemantauan.</p>
-      </div>
-      <div class="case-visuals">
-        <figure class="case-concept">
-          <div class="concept-stage">
-            <div class="case-flow">
-              <ol>
-              <li data-symbol="V/A" data-detail="Sistem membaca tegangan, arus, konsumsi energi, dan data kondisi baterai dari BMS.">Sensor daya dan BMS</li>
-              <li data-symbol="IoT" data-detail="Pembacaan daya dan baterai diteruskan melalui koneksi IoT untuk pemantauan jarak jauh.">Pengumpulan data</li>
-              <li data-symbol="UI" data-detail="Pengguna melihat status daya dan baterai serta fitur kontrol yang didemonstrasikan di aplikasi.">Aplikasi pemantauan</li>
-              </ol>
-            </div>
-            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
-          </div>
-          <figcaption>
-            Ilustrasi cara kerja
-            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
-          </figcaption>
-          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
-        </figure>
-      </div>
-    </section>
-  </div>
 
   <div class="container">
     <section class="section">
@@ -241,6 +214,32 @@
           <h3>Automation</h3>
           <p>Membuka jalan untuk respons otomatis berdasarkan kondisi daya dan baterai.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Cara Kerja</h2>
+        <p>Animasi konsep dari alat ukur dan BMS sampai aplikasi pemantauan.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-detail="Sistem membaca tegangan, arus, konsumsi energi, dan data kondisi baterai dari BMS.">Sensor daya dan BMS</li>
+              <li data-detail="Pembacaan daya dan baterai diteruskan melalui koneksi IoT untuk pemantauan jarak jauh.">Pengumpulan data</li>
+              <li data-detail="Pengguna melihat status daya dan baterai serta fitur kontrol yang didemonstrasikan di aplikasi.">Aplikasi pemantauan</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
       </div>
     </section>
 

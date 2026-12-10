@@ -83,7 +83,7 @@
 <meta name="twitter:description" content="Studi kasus MEDILINK oleh Muhammad Sigit Nugroho, platform identitas pasien berbasis RFID untuk integrasi sistem rumah sakit.">
 <meta name="twitter:image" content="https://sigitberkarya.com/medilink/share-preview.jpg">
 <meta name="twitter:image:alt" content="Cuplikan atau ilustrasi antarmuka MEDILINK dan simbol Sigit Berkarya">
-  <link rel="stylesheet" href="/workflow-demo.css">
+  <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
 </head>
 <body>
@@ -142,34 +142,6 @@
 </header>
 
 <main>
-  <div class="container">
-    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
-      <div class="section-head">
-        <h2 id="workflow-title">Identifikasi pasien dengan RFID</h2>
-        <p>Animasi rancangan menggunakan alur konseptual dan tidak menampilkan data pasien.</p>
-      </div>
-      <div class="case-visuals">
-        <figure class="case-concept">
-          <div class="concept-stage">
-            <div class="case-flow">
-              <ol>
-              <li data-symbol="RFID" data-detail="Perangkat membaca UID gelang sebagai pengenal untuk pencarian di sistem.">Pembacaan gelang</li>
-              <li data-symbol="API" data-detail="Layanan pusat dirancang memeriksa pemetaan UID dan hak akses petugas.">Pencarian di server</li>
-              <li data-symbol="UI" data-detail="Dashboard dirancang menampilkan data yang diizinkan untuk peran petugas yang aktif.">Ringkasan pasien</li>
-              </ol>
-            </div>
-            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
-          </div>
-          <figcaption>
-            Ilustrasi cara kerja
-            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
-          </figcaption>
-          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
-        </figure>
-      </div>
-    </section>
-  </div>
-
 
   <!-- PROBLEM -->
   <section class="section">
@@ -277,6 +249,34 @@
       </div>
     </div>
   </section>
+
+  <div class="container">
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Cara Kerja</h2>
+        <p>Animasi rancangan menggunakan alur konseptual dan tidak menampilkan data pasien.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="case-flow">
+              <ol>
+              <li data-detail="Perangkat membaca UID gelang sebagai pengenal untuk pencarian di sistem.">Pembacaan gelang</li>
+              <li data-detail="Layanan pusat dirancang memeriksa pemetaan UID dan hak akses petugas.">Pencarian di server</li>
+              <li data-detail="Dashboard dirancang menampilkan data yang diizinkan untuk peran petugas yang aktif.">Ringkasan pasien</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
+      </div>
+    </section>
+  </div>
 
   <!-- TECHNOLOGY -->
   <section class="section">

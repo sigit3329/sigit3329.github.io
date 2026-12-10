@@ -10,7 +10,8 @@
   <script src="/theme.js?v=2"></script>
   <link rel="stylesheet" href="/purityflow/style.css">
   <link rel="stylesheet" href="/project-theme.css?v=2">
-  <link rel="stylesheet" href="/case-study.css?v=3">
+  <link rel="stylesheet" href="/case-study.css?v=4">
+  <link rel="stylesheet" href="/workflow-demo.css?v=2">
   <script src="/case-concept.js?v=1" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sigitberkarya.com/arduino-sensor-automation-lab/">
@@ -39,7 +40,7 @@
 
   <main id="top">
     <div class="container">
-      <section class="hero project-overview" aria-labelledby="judul">
+      <section class="hero project-overview workflow-hero" aria-labelledby="judul">
         <div class="hero-copy">
           <p class="eyebrow">Prototype</p>
           <h1 id="judul">Lab Sensor &amp; Otomasi Arduino</h1>
@@ -50,28 +51,7 @@
             <a class="btn" href="#validasi">Lihat validasi</a>
           </div>
         </div>
-        <div class="case-visuals">
-          <figure class="case-concept" id="cara-kerja">
-            <div class="concept-stage">
-              <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Perangkat praktikum terdiri dari sensor, papan Arduino, dan tampilan pembacaan." decoding="async">
-              <span class="concept-highlight" aria-hidden="true"></span>
-              <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
-            </div>
-            <figcaption>
-              Ilustrasi konsep
-              <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
-            </figcaption>
-            <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
-          </figure>
-          <figure class="case-flow">
-            <figcaption>Ruang lingkup eksperimen</figcaption>
-            <ol>
-              <li data-detail="Tiap modul memilih sensor sesuai eksperimen, misalnya ultrasonik untuk jarak.">Sensor praktikum</li>
-              <li data-detail="Arduino membaca sinyal sensor dan membandingkan hasil dengan ambang pada modul alarm.">Arduino</li>
-              <li data-detail="LCD menampilkan pembacaan. LED atau buzzer memberi tanda sesuai modul.">Tampilan atau alarm</li>
-            </ol>
-          </figure>
-        </div>
+
       </section>
     </div>
     <div class="container">
@@ -82,6 +62,36 @@
           <p>Modul mencakup jarak ultrasonik, alarm suhu, level air, deteksi hujan, PIR, pembacaan analog KY-039, dan UID RFID. Pilihan keluaran pengajaran meliputi LCD, LED, dan buzzer sesuai modul.</p>
         </div>
       </section>
+
+    <section class="section workflow-demo" id="cara-kerja" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <h2 id="workflow-title">Cara Kerja</h2>
+        <p>Ruang lingkup eksperimen.</p>
+      </div>
+      <div class="case-visuals">
+        <figure class="case-concept">
+          <div class="concept-stage">
+            <div class="workflow-artwork">
+              <img src="ilustrasi-konsep.webp" width="960" height="424" alt="Perangkat praktikum terdiri dari sensor, papan Arduino, dan tampilan pembacaan." decoding="async">
+              <span class="concept-highlight" aria-hidden="true"></span>
+            </div>
+            <div class="case-flow">
+              <ol>
+              <li data-detail="Tiap modul memilih sensor sesuai eksperimen, misalnya ultrasonik untuk jarak.">Sensor praktikum</li>
+              <li data-detail="Arduino membaca sinyal sensor dan membandingkan hasil dengan ambang pada modul alarm.">Arduino</li>
+              <li data-detail="LCD menampilkan pembacaan. LED atau buzzer memberi tanda sesuai modul.">Tampilan atau alarm</li>
+              </ol>
+            </div>
+            <button class="concept-trigger" type="button" aria-label="Putar ilustrasi" aria-describedby="concept-status" hidden></button>
+          </div>
+          <figcaption>
+            Ilustrasi cara kerja
+            <button class="btn concept-toggle" type="button" aria-controls="concept-status" hidden>Putar alur</button>
+          </figcaption>
+          <p class="concept-status" id="concept-status" role="status" aria-atomic="true" hidden></p>
+        </figure>
+      </div>
+    </section>
       <section class="section" id="validasi">
         <div class="section-head">
           <p class="kicker">Status dan pengembangan</p>
